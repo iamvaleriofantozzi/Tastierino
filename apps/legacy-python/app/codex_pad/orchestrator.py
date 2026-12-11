@@ -147,6 +147,18 @@ class Orchestrator:
         if self.slots[i].state != FREE:
             self._free(i)
 
+    def reset(self):
+        """Free every slot and turn its LED off immediately."""
+        for i, slot in enumerate(self.slots):
+            slot.state = FREE
+            slot.session_id = None
+            slot.name = ""
+            slot.bound_at = 0.0
+            slot.done_at = 0.0
+            slot.release_at = None
+            self.sink.led_off(i)
+        self.unbound = []
+
     # --- clock -----------------------------------------------------------
     def tick(self, ts):
         """Bindings never expire; only long press can free a slot."""

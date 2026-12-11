@@ -44,6 +44,9 @@ scaled = (channel * (brightness + 1)) >> 8;
 - D− = `P3.7/UDM`, pin 13.
 - The datasheet warns against inserting resistors **in series** on P3.6/P3.7 when used for USB.
 - The 10 kΩ resistor from the initial procedure is a temporary pull-up connection between P3.6 and V33, not a series resistor on the data line.
+- **USB-C direct connection limitation (`CC1`/`CC2`):** direct USB-C to USB-C connection to a Mac does not power or enumerate the board because the PCB lacks proper independent **5.1 kΩ** pull-down resistors to `GND` on the `CC1` and `CC2` pins.
+  - **Current workaround:** connect through a USB-A hub (or a USB-C → USB-A adapter with a USB-A → USB-C cable), which supplies 5 V unconditionally.
+  - **Planned future hardware mod:** solder two independent **5.1 kΩ** pull-down resistors (`CC1 → GND` and `CC2 → GND`) on the USB-C receptacle to enable direct USB-C to USB-C connections.
 
 ## Verified identity
 

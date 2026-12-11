@@ -5,6 +5,7 @@ Routes:
   GET  /api/status              -> {slots, unbound, device}
   POST /api/slots/<i>/focus     -> trigger focus (same as short press)
   POST /api/slots/<i>/unbind    -> force unbind (same as long press)
+  POST /api/reset               -> clear every binding and turn LEDs off
   GET  /, /app.js, /styles.css  -> static UI
 """
 import json
@@ -40,7 +41,9 @@ class Handler(BaseHTTPRequestHandler):
         rt = self.runtime
         if path == "/api/status":
             data = rt.orch.status()
-            data["device"] = {"connected": rt.leds.connected}
+            # Query HID here rather than reporting the result of the last LED
+            # write: a pad can be plugged in after the daemon starts.
+            data["device"] = rt.leds.pad.status()
             self.send_json(200, data)
             return
         if path == "/":
@@ -61,6 +64,10 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         path = urlparse(self.path).path
         rt = self.runtime
+        if path == "/api/reset":
+            rt.reset()
+            self.send_json(200, rt.orch.status())
+            return
         parts = path.strip("/").split("/")
         if len(parts) == 3 and parts[0] == "api" and parts[1] == "slots":
             try:

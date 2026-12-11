@@ -11,7 +11,9 @@ async function refresh() {
   const r = await fetch("/api/status");
   const d = await r.json();
   document.getElementById("device").textContent =
-    "device: " + (d.device.connected ? "connesso" : "SCOLLEGATO");
+    d.device.connected
+      ? "device: connesso (Raw HID " + d.device.vid + ":" + d.device.pid + ")"
+      : "device: Raw HID " + d.device.vid + ":" + d.device.pid + " non rilevato";
   document.getElementById("device").className =
     "device " + (d.device.connected ? "ok" : "bad");
   const slots = document.getElementById("slots");
@@ -57,5 +59,19 @@ async function act(slot, action) {
   refresh();
 }
 
+async function reset() {
+  if (!confirm("Liberare tutti i tasti Codex Pad e spegnere i LED?")) return;
+  const button = document.getElementById("reset");
+  button.disabled = true;
+  try {
+    const response = await fetch("/api/reset", { method: "POST" });
+    if (!response.ok) throw new Error("reset non riuscito");
+    await refresh();
+  } finally {
+    button.disabled = false;
+  }
+}
+
+document.getElementById("reset").onclick = reset;
 refresh();
 setInterval(refresh, 2000);

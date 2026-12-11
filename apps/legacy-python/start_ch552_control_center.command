@@ -7,6 +7,7 @@ export PATH="/opt/homebrew/bin:/usr/local/bin:${HOME}/.local/bin:${HOME}/bin:${P
 
 if [[ -z "${WCHISP:-}" ]]; then
   for candidate in \
+    "${PWD}/../../tools/wchisp" \
     "${PWD}/tools/wchisp" \
     "${HOME}/.local/bin/wchisp" \
     "${HOME}/bin/wchisp" \
@@ -20,11 +21,16 @@ if [[ -z "${WCHISP:-}" ]]; then
   done
 fi
 
-if [[ ! -x .venv/bin/python ]]; then
+VENV_DIR=".venv"
+if [[ ! -x "${VENV_DIR}/bin/python" && -x "../../.venv/bin/python" ]]; then
+  VENV_DIR="../../.venv"
+fi
+if [[ ! -x "${VENV_DIR}/bin/python" ]]; then
   python3 -m venv .venv
   .venv/bin/pip install -r requirements.txt
+  VENV_DIR=".venv"
 fi
-.venv/bin/python -m app.configurator.server &
+"${VENV_DIR}/bin/python" -m app.configurator.server &
 server_pid=$!
 trap 'kill $server_pid 2>/dev/null || true' EXIT INT TERM
 sleep 1

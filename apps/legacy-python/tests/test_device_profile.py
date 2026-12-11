@@ -1,4 +1,5 @@
 from app.codex_pad.device_profile import DeviceProfile
+from app.configurator.device import DeviceError
 
 
 def mapping(code=0, key_type=0):
@@ -43,3 +44,17 @@ def test_device_profile_backup_apply_restore(tmp_path):
 
     assert not backup.exists()
     assert pad.calls[-1] == ("mask", 2)
+
+
+class OfflinePad:
+    def get_config(self):
+        raise DeviceError("Raw HID interface not found")
+
+
+def test_device_profile_allows_running_without_a_macropad(tmp_path):
+    backup = tmp_path / "backup.json"
+    profile = DeviceProfile(OfflinePad(), backup_path=backup)
+
+    assert profile.activate() is False
+    assert profile.active is False
+    assert not backup.exists()

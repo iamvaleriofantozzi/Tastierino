@@ -9,6 +9,7 @@ h1 { font-size: 1.4rem; }
 .device { margin-bottom: 1rem; font-size: 0.9rem; }
 .device.ok { color: #4c4; }
 .device.bad { color: #f66; }
+.reset { margin-bottom: 1rem; }
 #slots { display: flex; gap: 1rem; }
 .card {
   background: #1c1c1e;

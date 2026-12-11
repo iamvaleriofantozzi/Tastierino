@@ -98,6 +98,18 @@ def test_long_press_unbinds(orch):
     assert ("unbound_ack", 0) in orch.sink.calls
 
 
+def test_reset_clears_bindings_queue_and_leds(orch):
+    for sid in ("one", "two", "three", "four"):
+        orch.on_task_started(sid, sid, 1.0)
+
+    orch.reset()
+
+    assert [slot.state for slot in orch.slots] == [FREE, FREE, FREE]
+    assert all(slot.session_id is None for slot in orch.slots)
+    assert orch.unbound == []
+    assert orch.sink.calls[-3:] == [("led_off", 0), ("led_off", 1), ("led_off", 2)]
+
+
 def test_abort_red_stays_bound_until_acknowledged(orch):
     orch.on_task_started("a", "chat a", 100.0)
     orch.on_turn_aborted("a", 110.0)

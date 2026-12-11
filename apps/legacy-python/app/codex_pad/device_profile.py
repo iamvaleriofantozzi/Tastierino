@@ -8,6 +8,7 @@ import json
 import logging
 from pathlib import Path
 
+from app.configurator.device import DeviceError
 from app.configurator import protocol
 
 log = logging.getLogger(__name__)
@@ -57,14 +58,19 @@ class DeviceProfile:
             self.pad.set_keymap(empty, layer=layer, step=0)
 
     def activate(self):
-        if not self.backup_path.exists():
-            self._write_backup(self._capture())
-            log.info("saved device keymap backup to %s", self.backup_path)
-        else:
-            log.info("reusing existing device keymap backup %s", self.backup_path)
-        self._apply_codex()
+        try:
+            if not self.backup_path.exists():
+                self._write_backup(self._capture())
+                log.info("saved device keymap backup to %s", self.backup_path)
+            else:
+                log.info("reusing existing device keymap backup %s", self.backup_path)
+            self._apply_codex()
+        except DeviceError as exc:
+            log.warning("macropad unavailable; running without device profile: %s", exc)
+            return False
         self.active = True
         log.info("exclusive F13/F14/F15 key profile active (RAM only)")
+        return True
 
     def restore(self):
         if not self.backup_path.exists():

@@ -14,6 +14,7 @@
 | UI showed odd values during update | stale/cached tabs and changed config schema | disabled caching for JSON, page reload |
 | `wchisp` couldn't see the device | bootloader window expired | reset and issue the command immediately |
 | Uncertainty about the boot button | physical order not certain | hold all three down; the firmware reads `PIN_KEY1` |
+| Direct USB-C → USB-C to Mac does not work (works via USB-A hub) | missing/improper 5.1 kΩ pull-down resistors on `CC1`/`CC2` | use a USB-A hub or USB-A → USB-C cable for now; future mod: add two 5.1 kΩ resistors (`CC1`/`CC2` to `GND`) |
 
 ## Local checks
 

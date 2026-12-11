@@ -83,6 +83,12 @@ class Runtime:
         with self._lock:
             self.orch.save()
 
+    def reset(self):
+        """Clear all Codex Pad bindings and turn off every status LED."""
+        with self._lock:
+            self.orch.reset()
+            self.orch.save()
+
     # --- main loop -----------------------------------------------------------
     def _tick_loop(self):
         while True:
@@ -115,7 +121,8 @@ class Runtime:
             threading.Thread(target=self._tick_loop, daemon=True).start()
             serve(self)
         finally:
-            self.device_profile.restore()
+            if self.device_profile.active:
+                self.device_profile.restore()
 
 
 def main():

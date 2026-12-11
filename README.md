@@ -23,12 +23,18 @@ Stock firmware is locked. **This repo unlocks it**: local webapp, Raw HID protoc
 ## 🚀 Quick start (macOS)
 
 ```sh
-./start.command
+./start_ch552_control_center.command
 ```
 
-Or double-click `start.command`.
+Or double-click `start_ch552_control_center.command`.
 
 🌐 Local UI only: [http://127.0.0.1:8765](http://127.0.0.1:8765)
+
+### Codex Pad
+
+To start the Codex-task watcher and its pad-status UI, double-click
+`start_codex_pad.command` (or run `./start_codex_pad.command`). Its local UI is
+available at [http://127.0.0.1:8766](http://127.0.0.1:8766).
 
 ---
 
