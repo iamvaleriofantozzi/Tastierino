@@ -1,0 +1,17 @@
+Target dependency graph (6 targets)
+Target 'AllIncludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'TastierinoCoreTests-product' in project 'Tastierino'
+➜ Dependency on target 'TastierinoCoreTests-product' in project 'Tastierino' via transitive dependency through 'TastierinoCoreTests-test-runner'
+➜ Explicit dependency on target 'TastierinoCore-product' in project 'Tastierino'
+➜ Explicit dependency on target 'Tastierino-product' in project 'Tastierino'
+➜ Explicit dependency on target 'tastierino-cli-product' in project 'Tastierino'
+➜ Explicit dependency on target 'TastierinoCore' in project 'Tastierino'
+Target 'tastierino-cli-product' in project 'Tastierino'
+➜ Explicit dependency on target 'TastierinoCore' in project 'Tastierino'
+Target 'Tastierino-product' in project 'Tastierino'
+➜ Explicit dependency on target 'TastierinoCore' in project 'Tastierino'
+Target 'TastierinoCore-product' in project 'Tastierino'
+➜ Explicit dependency on target 'TastierinoCore' in project 'Tastierino'
+Target 'TastierinoCoreTests-product' in project 'Tastierino'
+➜ Explicit dependency on target 'TastierinoCore' in project 'Tastierino'
+Target 'TastierinoCore' in project 'Tastierino' (no dependencies)

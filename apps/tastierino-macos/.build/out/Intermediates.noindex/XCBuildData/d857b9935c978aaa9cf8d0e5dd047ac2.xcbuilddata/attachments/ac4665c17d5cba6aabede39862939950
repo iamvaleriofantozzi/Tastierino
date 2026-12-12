@@ -1,0 +1,111 @@
+{
+  "" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore-primary.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore-primary.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore-primary.dia",
+    "emit-module-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore-primary-emit-module.dia",
+    "pch" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore-primary.swiftdeps"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Core/AppVersion.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/AppVersion.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/AppVersion.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/AppVersion.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Core/ConfigStore.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/ConfigStore.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/ConfigStore.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/ConfigStore.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Core/DebugLogger.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/DebugLogger.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/DebugLogger.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/DebugLogger.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Core/LEDProfile.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/LEDProfile.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/LEDProfile.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/LEDProfile.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Core/Models.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/Models.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Core/PermissionsManager.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/PermissionsManager.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/PermissionsManager.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/PermissionsManager.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/HardwareHID/CH552DeviceManager.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/CH552DeviceManager.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/CH552DeviceManager.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/CH552DeviceManager.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/HardwareHID/HIDProtocol.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/HIDProtocol.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/HIDProtocol.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/HIDProtocol.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/HardwareHID/LEDController.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/LEDController.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/LEDController.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/LEDController.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Input/KeyTapManager.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/KeyTapManager.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/KeyTapManager.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/KeyTapManager.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Input/SlotOrchestrator.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/SlotOrchestrator.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/SlotOrchestrator.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/SlotOrchestrator.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Notifications/NotificationManager.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/NotificationManager.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/NotificationManager.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/NotificationManager.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Providers/AgentProvider.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/AgentProvider.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/AgentProvider.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/AgentProvider.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Providers/AntigravityProvider.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/AntigravityProvider.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/AntigravityProvider.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/AntigravityProvider.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Providers/ClaudeDesktopProvider.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/ClaudeDesktopProvider.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/ClaudeDesktopProvider.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/ClaudeDesktopProvider.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Providers/CodexProvider.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/CodexProvider.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/CodexProvider.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/CodexProvider.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Providers/FSEventsWatcher.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/FSEventsWatcher.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/FSEventsWatcher.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/FSEventsWatcher.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Providers/LocalEventServer.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/LocalEventServer.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/LocalEventServer.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/LocalEventServer.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Providers/OpenCodeProvider.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/OpenCodeProvider.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/OpenCodeProvider.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/OpenCodeProvider.o"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Providers/ProviderInstaller.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/ProviderInstaller.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/ProviderInstaller.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/ProviderInstaller.o"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Core/AppVersion.swift" : {
+    "abi-baseline-json" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore.abi.json",
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore-primary.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore-primary.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore-primary.dia",
+    "objc-header" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore-Swift.h",
+    "swiftdoc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore.swiftdoc",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore.swiftmodule",
+    "swiftsourceinfo" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/TastierinoCore.swiftsourceinfo"
+  }
+}

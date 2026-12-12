@@ -1,0 +1,4 @@
+module TastierinoCore {
+header "TastierinoCore-Swift.h"
+export *
+}

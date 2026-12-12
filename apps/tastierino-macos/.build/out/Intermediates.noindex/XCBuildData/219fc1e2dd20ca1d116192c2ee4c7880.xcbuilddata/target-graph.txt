@@ -1,0 +1,10 @@
+Target dependency graph (4 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'TastierinoCore-product' in project 'Tastierino'
+➜ Explicit dependency on target 'Tastierino-product' in project 'Tastierino'
+➜ Explicit dependency on target 'TastierinoCore' in project 'Tastierino'
+Target 'Tastierino-product' in project 'Tastierino'
+➜ Explicit dependency on target 'TastierinoCore' in project 'Tastierino'
+Target 'TastierinoCore-product' in project 'Tastierino'
+➜ Explicit dependency on target 'TastierinoCore' in project 'Tastierino'
+Target 'TastierinoCore' in project 'Tastierino' (no dependencies)

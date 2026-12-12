@@ -81,3 +81,40 @@ Tutti i colori, le modalità (`solid` / `breath`) e la velocità di pulsazione d
 ## 5. Notifiche macOS selettive
 - **Notifica macOS attiva (banner/suono):** solo su **`NEEDS_INPUT`** e **`ABORTED`**.
 - **Silenzioso (solo LED):** **`DONE`** (LED verde fisso sulla scrivania, senza banner/suono invadenti) e **`GENERATING`**.
+
+---
+
+## 6. Evoluzione app nativa macOS & Supporto Multi-Provider (`Tastierino`)
+
+> **Aggiornamento confermato dall'utente:** l'app evolve da daemon Python a **app nativa macOS** in Swift/SwiftUI con supporto multi-provider fin dalla v1.
+
+### 6.1 Identità & UX macOS
+- **Nome app:** **`Tastierino`** (app nativa macOS Swift/SwiftUI, target macOS 14+).
+- **Presenza di sistema:** vive nella **menu bar** (`MenuBarExtra` stile `.window`) con popover compatto e reattivo per stato hardware CH552, stato live dei 3 slot e azioni rapide.
+- **Finestra principale:** cliccando **"Impostazioni…"** dal popover (o `⌘,`) si apre la finestra Impostazioni nativa in **foreground** (passaggio dinamico di `NSApp.activationPolicy` da `.accessory` a `.regular` finché la finestra è visibile, e ritorno a `.accessory` alla chiusura).
+
+### 6.2 Supporto Multi-Provider (v1 — tutte Desktop App)
+1. **Codex Desktop (`Codex.app`):**
+   - Watcher nativo `FSEvents` su `~/.codex/sessions/*.jsonl` + `~/.codex/.codex-global-state.sqlite`.
+   - **Setup:** automatico (zero configurazione utente).
+2. **OpenCode Desktop (`OpenCode.app`):**
+   - Plugin nativo TypeScript in `~/.config/opencode/plugins/tastierino.ts` (installabile/aggiornabile con **1 click** dalle Impostazioni).
+   - Inoltra eventi real-time (`session.status`, `session.idle`, `session.error`, `session.deleted`, permission/input) all'endpoint locale di Tastierino.
+   - **2-tap:** supporta deep-link diretto `opencode://session/<id>` per portare in primo piano la sessione specifica.
+3. **Claude Desktop (`Claude.app`):**
+   - Hooks nativi in `~/.claude/settings.json` (`UserPromptSubmit`, `Notification`/`PermissionRequest`, `Stop`), installabili/rimovibili con **1 click** dalle Impostazioni (merge JSON non distruttivo), che inviano eventi all'endpoint locale di Tastierino per i tab **Code / Cowork**.
+   - **Limite noto (esplicitato in UI):** le chat puramente cloud di Claude Desktop non espongono hook locali; il supporto copre le sessioni locali Code/Cowork.
+4. **Antigravity Desktop (`Antigravity.app` / `Antigravity IDE.app`):**
+   - Watcher nativo `FSEvents` su `~/.gemini/antigravity/conversation_summaries.db` + `~/.gemini/antigravity/brain/<id>/.system_generated/logs/transcript.jsonl`.
+   - **Setup:** automatico (zero configurazione utente).
+5. **Endpoint locale unificato:**
+   - Server locale `NWListener` su **HTTP `127.0.0.1:47321`** (con token bearer opzionale / binding solo loopback) per ricevere eventi push JSON real-time da plugin OpenCode, hook Claude e futuri provider esterni senza polling.
+
+### 6.3 Gestione dei 3 Slot (Configurabile)
+- **Modalità predefinita — Dinamica** *(stile Work Louder Codex Micro)*:
+  - I 3 tasti riflettono dinamicamente gli ultimi 3 thread/agenti attivi tra **tutti i provider abilitati**.
+  - La chiusura o archiviazione di una sessione libera automaticamente lo slot (LED spento).
+  - Il **long-press (`>= 2s`)** resta disponibile come fallback manuale per scollegare lo slot.
+- **Pinning per singolo tasto:**
+  - Possibilità di **bloccare/pinnare un singolo tasto o più tasti** a un provider specifico (es. Tasto 1 pinnato su `Antigravity`, Tasto 2 e 3 `Dinamici`).
+  - Uno slot pinnato accetta esclusivamente sessioni di quel provider; gli slot dinamici si spartiscono gli altri provider/sessioni attive senza duplicare una sessione già assegnata.

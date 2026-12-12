@@ -1,0 +1,40 @@
+{
+  "source": "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/UI/SlotCardView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Scollega slot",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 117
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nessuna sessione attiva",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 104
+        }
+      },
+      {
+        "comment": "",
+        "key": "Libero",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 74
+        }
+      },
+      {
+        "comment": "",
+        "key": "Slot pinnato",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 83
+        }
+      }
+    ]
+  },
+  "version": 1
+}

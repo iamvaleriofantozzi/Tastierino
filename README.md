@@ -22,19 +22,22 @@ Stock firmware is locked. **This repo unlocks it**: local webapp, Raw HID protoc
 
 ## 🚀 Quick start (macOS)
 
+### Tastierino (App macOS Nativa — Consigliata)
+
+App nativa Swift/SwiftUI in barra dei menu per controllare i LED RGB e monitorare **Codex, Antigravity, OpenCode e Claude Desktop** con slot dinamici/pinnabili e 1-tap focus:
+
 ```sh
-./start_ch552_control_center.command
+cd apps/tastierino-macos
+./scripts/build_app.sh
+open dist/Tastierino.app
 ```
 
-Or double-click `start_ch552_control_center.command`.
+📖 Guida completa app macOS: [`docs/08-tastierino-macos-app.md`](docs/08-tastierino-macos-app.md)
 
-🌐 Local UI only: [http://127.0.0.1:8765](http://127.0.0.1:8765)
+### Legacy Python Apps (`apps/legacy-python/`)
 
-### Codex Pad
-
-To start the Codex-task watcher and its pad-status UI, double-click
-`start_codex_pad.command` (or run `./start_codex_pad.command`). Its local UI is
-available at [http://127.0.0.1:8766](http://127.0.0.1:8766).
+- **CH552 Control Center** (configuratore web + flash): `apps/legacy-python/start_ch552_control_center.command` → [http://127.0.0.1:8765](http://127.0.0.1:8765)
+- **Codex Pad** (watcher Python legacy): `apps/legacy-python/start_codex_pad.command` → [http://127.0.0.1:8766](http://127.0.0.1:8766)
 
 ---
 
