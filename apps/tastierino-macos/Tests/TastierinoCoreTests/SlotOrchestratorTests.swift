@@ -97,18 +97,111 @@ final class SlotOrchestratorTests: XCTestCase {
         XCTAssertEqual(orchestrator.slots[0].session?.unread, false)
     }
 
-    func testLongPressUnbindsSlotAndTriggersUnboundAck() {
+    func testManualUnbindSlotAndTriggersUnboundAck() {
         let s1 = makeSession(provider: .codex, id: "u1", state: .bound)
         orchestrator.reconcile(sessions: [s1])
         mockHID.reset()
 
-        orchestrator.handleLongPress(slot: 0)
+        orchestrator.unbindSlot(slot: 0)
         XCTAssertNil(orchestrator.slots[0].session)
         XCTAssertGreaterThanOrEqual(mockHID.sentPackets.count, 2)
 
         // Reconciling with same non-generating session keeps it unbound
         orchestrator.reconcile(sessions: [s1])
         XCTAssertNil(orchestrator.slots[0].session)
+    }
+
+    func testAutoReplacesBoundAndAbortedSlotsWhenNewSessionArrives() {
+        let s1 = makeSession(provider: .codex, id: "1", state: .generating, secondsAgo: 30)
+        let s2 = makeSession(provider: .opencode, id: "2", state: .done, unread: true, secondsAgo: 20)
+        let s3 = makeSession(provider: .claude, id: "3", state: .bound, unread: false, secondsAgo: 10)
+        orchestrator.reconcile(sessions: [s1, s2, s3])
+
+        // All 3 slots occupied: s3 is bound (replaceable), s1 generating & s2 unread done (protected)
+        let s4 = makeSession(provider: .antigravity, id: "4", state: .generating, secondsAgo: 1)
+        orchestrator.reconcile(sessions: [s1, s2, s3, s4])
+
+        let assignedIDs = Set(orchestrator.slots.compactMap { $0.session?.id })
+        XCTAssertTrue(assignedIDs.contains(s1.id))
+        XCTAssertTrue(assignedIDs.contains(s2.id))
+        XCTAssertTrue(assignedIDs.contains(s4.id))
+        XCTAssertFalse(assignedIDs.contains(s3.id))
+    }
+
+    func testProtectedSessionsAreNotEvictedByNewSessions() {
+        let s1 = makeSession(provider: .codex, id: "1", state: .generating, secondsAgo: 30)
+        let s2 = makeSession(provider: .opencode, id: "2", state: .needsInput, secondsAgo: 20)
+        let s3 = makeSession(provider: .claude, id: "3", state: .done, unread: true, secondsAgo: 10)
+        orchestrator.reconcile(sessions: [s1, s2, s3])
+
+        let s4 = makeSession(provider: .antigravity, id: "4", state: .generating, secondsAgo: 1)
+        orchestrator.reconcile(sessions: [s1, s2, s3, s4])
+
+        let assignedIDs = Set(orchestrator.slots.compactMap { $0.session?.id })
+        XCTAssertEqual(assignedIDs, Set([s1.id, s2.id, s3.id]))
+    }
+
+    func testLongPressVoiceRecordingAutoSendsReturnAfterDelay() {
+        let synth = MockKeySynthesizer()
+        let voice = VoiceTriggerController(synthesizer: synth, focusSettleDelay: 0)
+        configStore.config.voiceAutoSendDelay = 0.05
+        let provider = MockAgentProvider(id: .codex)
+        orchestrator = SlotOrchestrator(
+            configStore: configStore,
+            ledController: ledController,
+            providers: [provider],
+            voiceController: voice
+        )
+
+        let s1 = makeSession(provider: .codex, id: "v1", state: .bound)
+        orchestrator.reconcile(sessions: [s1])
+
+        orchestrator.handleLongPressStart(slot: 0)
+        XCTAssertEqual(provider.focusedSessionIDs, [s1.id])
+        XCTAssertEqual(synth.events.count, 1) // voice toggle start
+
+        orchestrator.handleLongPressEnd(slot: 0)
+        XCTAssertEqual(synth.events.count, 2) // voice toggle stop
+
+        let exp = expectation(description: "Auto-send Return fires")
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.12) {
+            exp.fulfill()
+        }
+        wait(for: [exp], timeout: 1.0)
+
+        XCTAssertEqual(synth.events.count, 3)
+        XCTAssertEqual(synth.events.last?.keyCode, VoiceTriggerController.returnKeyCode)
+    }
+
+    func testDoubleTapWithinWindowCancelsAutoSendAndKeepsMessage() {
+        let synth = MockKeySynthesizer()
+        let voice = VoiceTriggerController(synthesizer: synth, focusSettleDelay: 0)
+        configStore.config.voiceAutoSendDelay = 0.15
+        let provider = MockAgentProvider(id: .codex)
+        orchestrator = SlotOrchestrator(
+            configStore: configStore,
+            ledController: ledController,
+            providers: [provider],
+            voiceController: voice
+        )
+
+        let s1 = makeSession(provider: .codex, id: "v2", state: .bound)
+        orchestrator.reconcile(sessions: [s1])
+
+        orchestrator.handleLongPressStart(slot: 0)
+        orchestrator.handleLongPressEnd(slot: 0)
+        XCTAssertEqual(synth.events.count, 2)
+
+        // Double tap within countdown window cancels auto-send
+        orchestrator.handleDoubleTap(slot: 0)
+
+        let exp = expectation(description: "Auto-send window elapsed without sending Return")
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.25) {
+            exp.fulfill()
+        }
+        wait(for: [exp], timeout: 1.0)
+
+        XCTAssertEqual(synth.events.count, 2) // No Return key synthesized
     }
 
     func testVisualStabilityPreventsSlotJumpingBetweenUpdates() {
@@ -125,5 +218,44 @@ final class SlotOrchestratorTests: XCTestCase {
 
         XCTAssertEqual(orchestrator.slots[0].session?.id, s2.id)
         XCTAssertEqual(orchestrator.slots[1].session?.id, s1.id)
+    }
+}
+
+private final class MockKeySynthesizer: KeySynthesizer, @unchecked Sendable {
+    struct Event: Equatable {
+        enum Kind: Equatable { case press, down, up }
+        let kind: Kind
+        let keyCode: UInt16
+        let modifiers: [EncoderModifier]
+    }
+
+    var events: [Event] = []
+
+    func press(keyCode: UInt16, modifiers: [EncoderModifier]) {
+        events.append(Event(kind: .press, keyCode: keyCode, modifiers: modifiers))
+    }
+
+    func keyDown(keyCode: UInt16, modifiers: [EncoderModifier]) {
+        events.append(Event(kind: .down, keyCode: keyCode, modifiers: modifiers))
+    }
+
+    func keyUp(keyCode: UInt16, modifiers: [EncoderModifier]) {
+        events.append(Event(kind: .up, keyCode: keyCode, modifiers: modifiers))
+    }
+}
+
+private final class MockAgentProvider: AgentProvider, @unchecked Sendable {
+    let id: ProviderID
+    let setupStatus: ProviderSetupStatus = .automaticReady
+    var focusedSessionIDs: [String] = []
+
+    init(id: ProviderID) {
+        self.id = id
+    }
+
+    func start(onUpdate: @escaping @Sendable ([AgentSession]) -> Void) {}
+    func stop() {}
+    func focus(session: AgentSession) {
+        focusedSessionIDs.append(session.id)
     }
 }

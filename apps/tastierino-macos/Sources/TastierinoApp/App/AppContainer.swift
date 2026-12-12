@@ -116,8 +116,10 @@ public final class AppContainer: ObservableObject {
                     self.orchestrator.handleSingleTap(slot: slot)
                 case .doubleTap(let slot):
                     self.orchestrator.handleDoubleTap(slot: slot)
-                case .longPress(let slot):
-                    self.orchestrator.handleLongPress(slot: slot)
+                case .longPressStart(let slot):
+                    self.orchestrator.handleLongPressStart(slot: slot)
+                case .longPressEnd(let slot):
+                    self.orchestrator.handleLongPressEnd(slot: slot)
                 case .encoderReasoningStep:
                     break
                 }
@@ -332,7 +334,7 @@ public final class AppContainer: ObservableObject {
             if path == "/v1/actions/tap" {
                 orchestrator.handleSingleTap(slot: slot)
             } else {
-                orchestrator.handleLongPress(slot: slot)
+                orchestrator.unbindSlot(slot: slot)
             }
             return ("200 OK", #"{"ok":true}"#)
         }

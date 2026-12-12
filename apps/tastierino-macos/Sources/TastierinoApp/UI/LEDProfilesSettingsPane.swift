@@ -11,92 +11,154 @@ struct LEDProfilesSettingsPane: View {
         return configStore.config.customProfiles.firstIndex(where: { $0.id == selectedID })
     }
 
+    private var currentProfile: LEDProfile {
+        configStore.config.resolvedLEDProfile
+    }
+
     var body: some View {
-        Form {
-            Section("Profilo Attivo") {
-                Picker("Profilo LED", selection: $configStore.config.activeLEDProfileID) {
-                    ForEach(LEDProfileID.allCases) { profileID in
-                        Text(profileID.displayName).tag(profileID)
-                    }
-                }
-                .onChange(of: configStore.config.activeLEDProfileID) { _, newValue in
-                    if newValue == .custom {
-                        ensureAtLeastOneCustomProfile()
-                    }
-                }
-
-                VStack(alignment: .leading, spacing: 6) {
-                    HStack {
-                        Text("Luminosità Globale")
-                        Spacer()
-                        Text("\(Int(Double(configStore.config.globalBrightness) / 255.0 * 100))%")
-                            .foregroundStyle(.secondary)
-                            .monospacedDigit()
-                    }
-                    Slider(
-                        value: Binding(
-                            get: { Double(configStore.config.globalBrightness) },
-                            set: { configStore.config.globalBrightness = UInt8($0.rounded()) }
-                        ),
-                        in: 10...255,
-                        step: 1
+        ScrollView {
+            VStack(alignment: .leading, spacing: 22) {
+                HStack(alignment: .center) {
+                    ApplePageHeader(
+                        title: "Luci LED",
+                        subtitle: "Scegli un tema luminoso o crea il tuo profilo personalizzato."
                     )
-                }
-
-                HStack {
-                    Button("Testa sui LED") {
+                    Spacer()
+                    Button("Testa luci") {
                         ledController.playTestWave()
                     }
-                    Spacer()
+                    .appleGlassButton()
                 }
-            }
 
-            if configStore.config.activeLEDProfileID == .custom {
-                Section("Profili Custom Salvati") {
-                    HStack {
-                        Picker("Profilo Custom", selection: Binding<UUID?>(
-                            get: { configStore.config.selectedCustomProfileID },
-                            set: { configStore.config.selectedCustomProfileID = $0 }
-                        )) {
-                            ForEach(configStore.config.customProfiles) { item in
-                                Text(item.name).tag(Optional(item.id))
+                // Live 5-state preview
+                AppleSettingsGroup("Anteprima") {
+                    HStack(spacing: 0) {
+                        previewCell("Letto", style: currentProfile.bound)
+                        previewCell("Al lavoro", style: currentProfile.generating)
+                        previewCell("Attenzione", style: currentProfile.needsInput)
+                        previewCell("Completato", style: currentProfile.done)
+                        previewCell("Errore", style: currentProfile.aborted)
+                    }
+                    .padding(.vertical, 14)
+                    .padding(.horizontal, 8)
+                }
+
+                // Profile & Brightness
+                AppleSettingsGroup("Stile") {
+                    AppleSettingsRow("Tema") {
+                        Picker("", selection: $configStore.config.activeLEDProfileID) {
+                            ForEach(LEDProfileID.allCases) { profileID in
+                                Text(profileID.displayName).tag(profileID)
+                            }
+                        }
+                        .labelsHidden()
+                        .frame(width: 190)
+                        .onChange(of: configStore.config.activeLEDProfileID) { _, newValue in
+                            if newValue == .custom {
+                                ensureAtLeastOneCustomProfile()
+                            }
+                        }
+                    }
+
+                    AppleRowDivider()
+
+                    HStack(spacing: 12) {
+                        Text("Luminosità")
+                            .font(.body)
+                            .frame(width: 82, alignment: .leading)
+
+                        Image(systemName: "sun.min")
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+
+                        Slider(
+                            value: Binding(
+                                get: { Double(configStore.config.globalBrightness) },
+                                set: { configStore.config.globalBrightness = UInt8($0.rounded()) }
+                            ),
+                            in: 10...255,
+                            step: 1
+                        )
+
+                        Image(systemName: "sun.max")
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+
+                        Text("\(Int(Double(configStore.config.globalBrightness) / 255.0 * 100))%")
+                            .font(.caption.monospacedDigit())
+                            .foregroundStyle(.secondary)
+                            .frame(width: 36, alignment: .trailing)
+                    }
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 11)
+                }
+
+                // Custom Profiles
+                if configStore.config.activeLEDProfileID == .custom {
+                    AppleSettingsGroup("Profili personalizzati") {
+                        AppleSettingsRow("Profilo") {
+                            HStack(spacing: 8) {
+                                Picker("", selection: Binding<UUID?>(
+                                    get: { configStore.config.selectedCustomProfileID },
+                                    set: { configStore.config.selectedCustomProfileID = $0 }
+                                )) {
+                                    ForEach(configStore.config.customProfiles) { item in
+                                        Text(item.name).tag(Optional(item.id))
+                                    }
+                                }
+                                .labelsHidden()
+                                .frame(width: 160)
+
+                                Button {
+                                    createNewCustomProfile()
+                                } label: {
+                                    Image(systemName: "plus")
+                                }
+                                .controlSize(.small)
+                                .appleGlassButton()
+                                .help("Nuovo profilo")
+
+                                Button(role: .destructive) {
+                                    deleteSelectedCustomProfile()
+                                } label: {
+                                    Image(systemName: "trash")
+                                }
+                                .controlSize(.small)
+                                .appleGlassButton()
+                                .disabled(configStore.config.customProfiles.count <= 1)
+                                .help("Elimina profilo")
                             }
                         }
 
-                        Button {
-                            createNewCustomProfile()
-                        } label: {
-                            Image(systemName: "plus")
+                        if let idx = activeCustomIndex {
+                            AppleRowDivider()
+                            AppleSettingsRow("Nome") {
+                                TextField("Nome profilo", text: $configStore.config.customProfiles[idx].name)
+                                    .textFieldStyle(.roundedBorder)
+                                    .frame(width: 224)
+                            }
                         }
-                        .help("Crea nuovo profilo custom")
-
-                        Button(role: .destructive) {
-                            deleteSelectedCustomProfile()
-                        } label: {
-                            Image(systemName: "trash")
-                        }
-                        .disabled(configStore.config.customProfiles.count <= 1)
-                        .help("Elimina profilo custom")
                     }
 
                     if let idx = activeCustomIndex {
-                        TextField("Nome profilo", text: $configStore.config.customProfiles[idx].name)
-                    }
-                }
-
-                if let idx = activeCustomIndex {
-                    Section("Personalizzazione Stati — \(configStore.config.customProfiles[idx].name)") {
-                        stateEditor(title: "Collegato / Letto (BOUND)", style: $configStore.config.customProfiles[idx].profile.bound)
-                        stateEditor(title: "In elaborazione (GENERATING)", style: $configStore.config.customProfiles[idx].profile.generating)
-                        stateEditor(title: "Richiede input (NEEDS_INPUT)", style: $configStore.config.customProfiles[idx].profile.needsInput)
-                        stateEditor(title: "Completato (DONE)", style: $configStore.config.customProfiles[idx].profile.done)
-                        stateEditor(title: "Interrotto (ABORTED)", style: $configStore.config.customProfiles[idx].profile.aborted)
+                        AppleSettingsGroup("Colori ed effetti") {
+                            stateRow("Letto", style: $configStore.config.customProfiles[idx].profile.bound)
+                            AppleRowDivider()
+                            stateRow("Al lavoro", style: $configStore.config.customProfiles[idx].profile.generating)
+                            AppleRowDivider()
+                            stateRow("Richiede attenzione", style: $configStore.config.customProfiles[idx].profile.needsInput)
+                            AppleRowDivider()
+                            stateRow("Completato", style: $configStore.config.customProfiles[idx].profile.done)
+                            AppleRowDivider()
+                            stateRow("Errore", style: $configStore.config.customProfiles[idx].profile.aborted)
+                        }
                     }
                 }
             }
+            .padding(28)
+            .frame(maxWidth: 640, alignment: .leading)
+            .animation(LiquidMotion.snappy, value: configStore.config.activeLEDProfileID)
         }
-        .formStyle(.grouped)
-        .navigationTitle("LED & Profili")
         .onAppear {
             if configStore.config.activeLEDProfileID == .custom {
                 ensureAtLeastOneCustomProfile()
@@ -104,54 +166,48 @@ struct LEDProfilesSettingsPane: View {
         }
     }
 
-    private func ensureAtLeastOneCustomProfile() {
-        if configStore.config.customProfiles.isEmpty {
-            let initial = NamedCustomProfile(name: "Custom 1", profile: configStore.config.customLEDProfile)
-            configStore.config.customProfiles = [initial]
-            configStore.config.selectedCustomProfileID = initial.id
-        } else if configStore.config.selectedCustomProfileID == nil || activeCustomIndex == nil {
-            configStore.config.selectedCustomProfileID = configStore.config.customProfiles.first?.id
+    private func previewCell(_ label: String, style: LEDStateStyle) -> some View {
+        VStack(spacing: 6) {
+            LiquidLEDOrb(style: style, size: 12)
+            Text(label)
+                .font(.caption)
+                .foregroundStyle(.secondary)
         }
+        .frame(maxWidth: .infinity)
     }
 
-    private func createNewCustomProfile() {
-        let count = configStore.config.customProfiles.count + 1
-        let baseProfile = activeCustomIndex.map { configStore.config.customProfiles[$0].profile } ?? .codexClassic
-        let newProfile = NamedCustomProfile(name: "Custom \(count)", profile: baseProfile)
-        configStore.config.customProfiles.append(newProfile)
-        configStore.config.selectedCustomProfileID = newProfile.id
-    }
+    private func stateRow(_ title: String, style: Binding<LEDStateStyle>) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            HStack(spacing: 10) {
+                LiquidLEDOrb(style: style.wrappedValue, size: 10)
+                    .frame(width: 18)
 
-    private func deleteSelectedCustomProfile() {
-        guard let idx = activeCustomIndex, configStore.config.customProfiles.count > 1 else { return }
-        configStore.config.customProfiles.remove(at: idx)
-        configStore.config.selectedCustomProfileID = configStore.config.customProfiles.first?.id
-    }
-
-    private func stateEditor(title: String, style: Binding<LEDStateStyle>) -> some View {
-        VStack(alignment: .leading, spacing: 8) {
-            HStack {
                 Text(title)
-                    .font(.subheadline.weight(.medium))
+                    .font(.body)
+
                 Spacer()
+
                 if style.wrappedValue.mode != .off {
                     ColorPicker("", selection: colorBinding(for: style), supportsOpacity: false)
                         .labelsHidden()
                 }
-                Picker("Modalità", selection: modeTypeBinding(for: style)) {
+
+                Picker("", selection: modeTypeBinding(for: style)) {
                     Text("Spento").tag("off")
                     Text("Fisso").tag("solid")
-                    Text("Breathing").tag("breath")
+                    Text("Onda").tag("breath")
                 }
                 .labelsHidden()
-                .frame(width: 110)
+                .pickerStyle(.segmented)
+                .frame(width: 186)
             }
 
             if style.wrappedValue.mode != .off {
-                HStack {
-                    Text("Luminosità")
+                HStack(spacing: 10) {
+                    Text("Intensità")
                         .font(.caption)
                         .foregroundStyle(.secondary)
+                        .frame(width: 60, alignment: .leading)
                     Slider(
                         value: Binding(
                             get: { Double(style.wrappedValue.brightness) },
@@ -163,15 +219,17 @@ struct LEDProfilesSettingsPane: View {
                     Text("\(Int(Double(style.wrappedValue.brightness) / 255.0 * 100))%")
                         .font(.caption.monospacedDigit())
                         .foregroundStyle(.secondary)
-                        .frame(width: 42, alignment: .trailing)
+                        .frame(width: 36, alignment: .trailing)
                 }
+                .padding(.leading, 28)
             }
 
             if case .breath(let periodMs, let minDivisor) = style.wrappedValue.mode {
-                HStack {
-                    Text("Periodo")
+                HStack(spacing: 10) {
+                    Text("Velocità")
                         .font(.caption)
                         .foregroundStyle(.secondary)
+                        .frame(width: 60, alignment: .leading)
                     Slider(
                         value: Binding(
                             get: { Double(periodMs) },
@@ -180,22 +238,45 @@ struct LEDProfilesSettingsPane: View {
                         in: 500...3000,
                         step: 50
                     )
-                    Text("\(periodMs) ms")
+                    Text(String(format: "%.1fs", Double(periodMs) / 1000.0))
                         .font(.caption.monospacedDigit())
                         .foregroundStyle(.secondary)
-                        .frame(width: 58, alignment: .trailing)
+                        .frame(width: 36, alignment: .trailing)
                 }
+                .padding(.leading, 28)
             }
         }
-        .padding(.vertical, 2)
+        .padding(.horizontal, 14)
+        .padding(.vertical, 11)
+    }
+
+    private func ensureAtLeastOneCustomProfile() {
+        if configStore.config.customProfiles.isEmpty {
+            let initial = NamedCustomProfile(name: "Personale 1", profile: configStore.config.customLEDProfile)
+            configStore.config.customProfiles = [initial]
+            configStore.config.selectedCustomProfileID = initial.id
+        } else if configStore.config.selectedCustomProfileID == nil || activeCustomIndex == nil {
+            configStore.config.selectedCustomProfileID = configStore.config.customProfiles.first?.id
+        }
+    }
+
+    private func createNewCustomProfile() {
+        let count = configStore.config.customProfiles.count + 1
+        let baseProfile = activeCustomIndex.map { configStore.config.customProfiles[$0].profile } ?? .codexClassic
+        let newProfile = NamedCustomProfile(name: "Personale \(count)", profile: baseProfile)
+        configStore.config.customProfiles.append(newProfile)
+        configStore.config.selectedCustomProfileID = newProfile.id
+    }
+
+    private func deleteSelectedCustomProfile() {
+        guard let idx = activeCustomIndex, configStore.config.customProfiles.count > 1 else { return }
+        configStore.config.customProfiles.remove(at: idx)
+        configStore.config.selectedCustomProfileID = configStore.config.customProfiles.first?.id
     }
 
     private func colorBinding(for style: Binding<LEDStateStyle>) -> Binding<Color> {
         Binding<Color>(
-            get: {
-                let c = style.wrappedValue.color
-                return Color(red: Double(c.r) / 255.0, green: Double(c.g) / 255.0, blue: Double(c.b) / 255.0)
-            },
+            get: { style.wrappedValue.color.swiftUIColor },
             set: { newColor in
                 let ns = NSColor(newColor).usingColorSpace(.sRGB) ?? NSColor.white
                 style.wrappedValue.color = RGBColor(

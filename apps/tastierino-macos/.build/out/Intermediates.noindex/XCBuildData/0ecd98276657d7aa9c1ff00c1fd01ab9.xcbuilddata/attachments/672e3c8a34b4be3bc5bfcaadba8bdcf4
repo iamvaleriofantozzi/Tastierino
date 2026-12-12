@@ -1,0 +1,129 @@
+{
+  "" : {
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/Tastierino-primary.dia",
+    "emit-module-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/Tastierino-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/Tastierino-primary-emit-module.dia",
+    "pch" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/Tastierino-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/Tastierino-primary.swiftdeps"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/App/AppContainer.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppContainer.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppContainer.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppContainer.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppContainer.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppContainer.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppContainer.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppContainer.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppContainer~partial.swiftmodule"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/App/AppDelegate.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppDelegate.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppDelegate.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppDelegate.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppDelegate.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppDelegate.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppDelegate.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppDelegate.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/AppDelegate~partial.swiftmodule"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/App/TastierinoApp.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/TastierinoApp.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/TastierinoApp.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/TastierinoApp.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/TastierinoApp.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/TastierinoApp.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/TastierinoApp.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/TastierinoApp.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/TastierinoApp~partial.swiftmodule"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/UI/EncoderSettingsPane.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/EncoderSettingsPane.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/EncoderSettingsPane.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/EncoderSettingsPane.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/EncoderSettingsPane.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/EncoderSettingsPane.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/EncoderSettingsPane.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/EncoderSettingsPane.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/EncoderSettingsPane~partial.swiftmodule"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/UI/GeneralSettingsPane.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/GeneralSettingsPane.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/GeneralSettingsPane.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/GeneralSettingsPane.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/GeneralSettingsPane.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/GeneralSettingsPane.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/GeneralSettingsPane.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/GeneralSettingsPane.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/GeneralSettingsPane~partial.swiftmodule"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/UI/HardwareDiagnosticsPane.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/HardwareDiagnosticsPane.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/HardwareDiagnosticsPane.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/HardwareDiagnosticsPane.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/HardwareDiagnosticsPane.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/HardwareDiagnosticsPane.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/HardwareDiagnosticsPane.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/HardwareDiagnosticsPane.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/HardwareDiagnosticsPane~partial.swiftmodule"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/UI/LEDProfilesSettingsPane.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LEDProfilesSettingsPane.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LEDProfilesSettingsPane.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LEDProfilesSettingsPane.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LEDProfilesSettingsPane.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LEDProfilesSettingsPane.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LEDProfilesSettingsPane.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LEDProfilesSettingsPane.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LEDProfilesSettingsPane~partial.swiftmodule"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/UI/LiquidGlassTheme.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme~partial.swiftmodule"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/UI/MenuBarPopoverView.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/MenuBarPopoverView.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/MenuBarPopoverView.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/MenuBarPopoverView.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/MenuBarPopoverView.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/MenuBarPopoverView.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/MenuBarPopoverView.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/MenuBarPopoverView.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/MenuBarPopoverView~partial.swiftmodule"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/UI/ProvidersSlotsSettingsPane.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/ProvidersSlotsSettingsPane.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/ProvidersSlotsSettingsPane.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/ProvidersSlotsSettingsPane.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/ProvidersSlotsSettingsPane.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/ProvidersSlotsSettingsPane.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/ProvidersSlotsSettingsPane.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/ProvidersSlotsSettingsPane.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/ProvidersSlotsSettingsPane~partial.swiftmodule"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/UI/SettingsWindowView.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SettingsWindowView.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SettingsWindowView.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SettingsWindowView.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SettingsWindowView.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SettingsWindowView.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SettingsWindowView.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SettingsWindowView.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SettingsWindowView~partial.swiftmodule"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/UI/SlotCardView.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SlotCardView.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SlotCardView.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SlotCardView.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SlotCardView.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SlotCardView.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SlotCardView.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SlotCardView.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/SlotCardView~partial.swiftmodule"
+  }
+}

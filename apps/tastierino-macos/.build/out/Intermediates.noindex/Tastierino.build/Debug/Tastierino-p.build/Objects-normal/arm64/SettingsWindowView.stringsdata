@@ -1,5 +1,24 @@
 {
   "source": "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/UI/SettingsWindowView.swift",
-  "tables": {},
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Tastierino connesso",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 95
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tastierino disconnesso",
+        "location": {
+          "startingColumn": 77,
+          "startingLine": 95
+        }
+      }
+    ]
+  },
   "version": 1
 }

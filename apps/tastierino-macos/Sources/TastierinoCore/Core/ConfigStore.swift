@@ -17,6 +17,70 @@ public enum EncoderModifier: String, Codable, CaseIterable, Sendable, Identifiab
         case .shift: return "⇧ Shift"
         }
     }
+
+    public var shortSymbol: String {
+        switch self {
+        case .command: return "⌘"
+        case .option: return "⌥"
+        case .control: return "⌃"
+        case .shift: return "⇧"
+        }
+    }
+}
+
+public enum VoiceTriggerMode: String, Codable, CaseIterable, Sendable, Identifiable {
+    case toggle
+    case hold
+
+    public var id: String { rawValue }
+
+    public var displayName: String {
+        switch self {
+        case .toggle: return "Toggle (premi / premi)"
+        case .hold: return "Hold (tieni premuto)"
+        }
+    }
+}
+
+public struct VoiceShortcut: Codable, Equatable, Sendable {
+    public var keyCode: UInt16
+    public var modifiers: [EncoderModifier]
+    public var mode: VoiceTriggerMode
+
+    public init(keyCode: UInt16, modifiers: [EncoderModifier], mode: VoiceTriggerMode = .toggle) {
+        self.keyCode = keyCode
+        self.modifiers = modifiers
+        self.mode = mode
+    }
+
+    public static let defaultShortcut = VoiceShortcut(keyCode: 46, modifiers: [.control], mode: .toggle) // ⌃M
+
+    public static var defaultPerProvider: [ProviderID: VoiceShortcut] {
+        [
+            .antigravity: VoiceShortcut(keyCode: 46, modifiers: [.control], mode: .toggle),            // ⌃M
+            .codex: VoiceShortcut(keyCode: 2, modifiers: [.control, .shift], mode: .toggle),          // ⌃⇧D
+            .claude: VoiceShortcut(keyCode: 57, modifiers: [], mode: .toggle),                        // ⇪ Caps Lock
+            .opencode: VoiceShortcut(keyCode: 46, modifiers: [.control], mode: .toggle)               // ⌃M
+        ]
+    }
+
+    public var displayString: String {
+        let mods = modifiers.map(\.shortSymbol).joined()
+        return "\(mods)\(Self.keyName(for: keyCode))"
+    }
+
+    public static func keyName(for keyCode: UInt16) -> String {
+        switch keyCode {
+        case 46: return "M"
+        case 49: return "Space"
+        case 9: return "V"
+        case 2: return "D"
+        case 15: return "R"
+        case 36: return "Return"
+        case 57: return "⇪ Caps Lock"
+        default: return "Key(\(keyCode))"
+        }
+    }
 }
 
 public struct AppConfig: Codable, Equatable, Sendable {
@@ -34,6 +98,8 @@ public struct AppConfig: Codable, Equatable, Sendable {
     public var localServerPort: UInt16
     public var launchAtLogin: Bool
     public var debugLoggingEnabled: Bool
+    public var voiceShortcuts: [ProviderID: VoiceShortcut]
+    public var voiceAutoSendDelay: TimeInterval
 
     public init(
         schemaVersion: Int = 1,
@@ -49,7 +115,9 @@ public struct AppConfig: Codable, Equatable, Sendable {
         encoderReasoningEnabled: Bool = true,
         localServerPort: UInt16 = 47321,
         launchAtLogin: Bool = false,
-        debugLoggingEnabled: Bool = false
+        debugLoggingEnabled: Bool = false,
+        voiceShortcuts: [ProviderID: VoiceShortcut] = VoiceShortcut.defaultPerProvider,
+        voiceAutoSendDelay: TimeInterval = 3.0
     ) {
         self.schemaVersion = schemaVersion
         self.enabledProviders = enabledProviders
@@ -65,6 +133,8 @@ public struct AppConfig: Codable, Equatable, Sendable {
         self.localServerPort = localServerPort
         self.launchAtLogin = launchAtLogin
         self.debugLoggingEnabled = debugLoggingEnabled
+        self.voiceShortcuts = voiceShortcuts
+        self.voiceAutoSendDelay = voiceAutoSendDelay
     }
 
     public init(from decoder: Decoder) throws {
@@ -85,6 +155,8 @@ public struct AppConfig: Codable, Equatable, Sendable {
         self.localServerPort = try c.decodeIfPresent(UInt16.self, forKey: .localServerPort) ?? d.localServerPort
         self.launchAtLogin = try c.decodeIfPresent(Bool.self, forKey: .launchAtLogin) ?? d.launchAtLogin
         self.debugLoggingEnabled = try c.decodeIfPresent(Bool.self, forKey: .debugLoggingEnabled) ?? d.debugLoggingEnabled
+        self.voiceShortcuts = try c.decodeIfPresent([ProviderID: VoiceShortcut].self, forKey: .voiceShortcuts) ?? d.voiceShortcuts
+        self.voiceAutoSendDelay = try c.decodeIfPresent(TimeInterval.self, forKey: .voiceAutoSendDelay) ?? d.voiceAutoSendDelay
     }
 
     public static let `default` = AppConfig()

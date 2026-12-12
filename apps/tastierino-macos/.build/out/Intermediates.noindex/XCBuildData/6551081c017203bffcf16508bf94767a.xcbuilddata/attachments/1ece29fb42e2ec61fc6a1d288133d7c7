@@ -1,0 +1,19 @@
+{
+  "" : {
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/tastierino-cli-p.build/Objects-normal/arm64/tastierino-cli-primary.dia",
+    "emit-module-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/tastierino-cli-p.build/Objects-normal/arm64/tastierino-cli-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/tastierino-cli-p.build/Objects-normal/arm64/tastierino-cli-primary-emit-module.dia",
+    "pch" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/tastierino-cli-p.build/Objects-normal/arm64/tastierino-cli-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/tastierino-cli-p.build/Objects-normal/arm64/tastierino-cli-primary.swiftdeps"
+  },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCLI/main.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/tastierino-cli-p.build/Objects-normal/arm64/main.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/tastierino-cli-p.build/Objects-normal/arm64/main.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/tastierino-cli-p.build/Objects-normal/arm64/main.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/tastierino-cli-p.build/Objects-normal/arm64/main.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/tastierino-cli-p.build/Objects-normal/arm64/main.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/tastierino-cli-p.build/Objects-normal/arm64/main.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/tastierino-cli-p.build/Objects-normal/arm64/main.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/tastierino-cli-p.build/Objects-normal/arm64/main~partial.swiftmodule"
+  }
+}

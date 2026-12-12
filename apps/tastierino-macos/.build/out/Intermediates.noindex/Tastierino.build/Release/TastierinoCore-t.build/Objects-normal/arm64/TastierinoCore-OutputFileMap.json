@@ -63,6 +63,11 @@
     "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/SlotOrchestrator.bc",
     "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/SlotOrchestrator.o"
   },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Input/VoiceTriggerController.swift" : {
+    "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/VoiceTriggerController.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/VoiceTriggerController.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/VoiceTriggerController.o"
+  },
   "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Notifications/NotificationManager.swift" : {
     "index-unit-output-path" : "/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/NotificationManager.o",
     "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Release/TastierinoCore-t.build/Objects-normal/arm64/NotificationManager.bc",

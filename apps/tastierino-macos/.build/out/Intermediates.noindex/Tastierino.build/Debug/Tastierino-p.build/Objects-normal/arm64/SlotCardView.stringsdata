@@ -4,34 +4,34 @@
     "Localizable": [
       {
         "comment": "",
-        "key": "Scollega slot",
-        "location": {
-          "startingColumn": 23,
-          "startingLine": 117
-        }
-      },
-      {
-        "comment": "",
-        "key": "Nessuna sessione attiva",
+        "key": "Tasto %lld",
         "location": {
           "startingColumn": 26,
-          "startingLine": 104
+          "startingLine": 70
         }
       },
       {
         "comment": "",
-        "key": "Libero",
+        "key": "Disponibile",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 73
+        }
+      },
+      {
+        "comment": "",
+        "key": "·",
         "location": {
           "startingColumn": 30,
-          "startingLine": 74
+          "startingLine": 55
         }
       },
       {
         "comment": "",
-        "key": "Slot pinnato",
+        "key": "Scollega",
         "location": {
-          "startingColumn": 35,
-          "startingLine": 83
+          "startingColumn": 27,
+          "startingLine": 92
         }
       }
     ]

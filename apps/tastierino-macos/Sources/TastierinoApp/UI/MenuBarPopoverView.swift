@@ -7,15 +7,36 @@ struct MenuBarPopoverView: View {
     @ObservedObject var configStore: ConfigStore
     let onOpenSettings: () -> Void
 
-    @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
+    @State private var hoveredFooter: String?
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            headerView
+        VStack(alignment: .leading, spacing: 0) {
+            // Header
+            HStack(alignment: .center) {
+                Text("Tastierino")
+                    .font(.headline.weight(.semibold))
+                    .tracking(-0.2)
+
+                Spacer()
+
+                HStack(spacing: 6) {
+                    Circle()
+                        .fill(orchestrator.isHardwareConnected ? Color.green : Color.orange)
+                        .frame(width: 7, height: 7)
+                    Text(orchestrator.isHardwareConnected ? "Connesso" : "Disconnesso")
+                        .font(.caption.weight(.medium))
+                        .foregroundStyle(.secondary)
+                }
+            }
+            .padding(.horizontal, 16)
+            .padding(.top, 14)
+            .padding(.bottom, 12)
 
             Divider()
+                .padding(.horizontal, 12)
 
-            VStack(spacing: 8) {
+            // 3 Slot Rows
+            VStack(spacing: 2) {
                 ForEach(orchestrator.slots) { slot in
                     SlotCardView(
                         slot: slot,
@@ -24,82 +45,61 @@ struct MenuBarPopoverView: View {
                             orchestrator.handleSingleTap(slot: slot.index)
                         },
                         onUnbind: {
-                            orchestrator.handleLongPress(slot: slot.index)
+                            orchestrator.unbindSlot(slot: slot.index)
                         }
                     )
                 }
             }
+            .padding(.horizontal, 8)
+            .padding(.vertical, 8)
 
             Divider()
+                .padding(.horizontal, 12)
 
-            footerView
-        }
-        .padding(14)
-        .frame(width: 340)
-        .fixedSize(horizontal: false, vertical: true)
-        .background {
-            if reduceTransparency {
-                Color(nsColor: .windowBackgroundColor)
-            } else {
-                Rectangle().fill(.regularMaterial)
-            }
-        }
-    }
-
-    private var headerView: some View {
-        HStack(spacing: 8) {
-            Image(systemName: "keyboard.badge.ellipsis")
-                .symbolRenderingMode(.hierarchical)
-                .font(.title3)
-                .foregroundStyle(.primary)
-
-            Text("Tastierino")
-                .font(.headline)
-
-            Spacer()
-
-            HStack(spacing: 5) {
-                Circle()
-                    .fill(orchestrator.isHardwareConnected ? Color.green : Color.orange)
-                    .frame(width: 7, height: 7)
-                if orchestrator.isHardwareConnected {
-                    if let fw = orchestrator.firmwareVersion {
-                        Text("Connesso • v\(fw)")
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
-                    } else {
-                        Text("Connesso")
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
+            // Footer
+            HStack(spacing: 6) {
+                Button(action: onOpenSettings) {
+                    HStack(spacing: 6) {
+                        Image(systemName: "gearshape")
+                            .font(.subheadline)
+                        Text("Impostazioni…")
+                            .font(.subheadline)
                     }
-                } else {
-                    Text("Disconnesso")
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
+                    .foregroundStyle(.primary)
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 6)
+                    .background(
+                        RoundedRectangle(cornerRadius: 7, style: .continuous)
+                            .fill(hoveredFooter == "settings" ? Color.primary.opacity(0.08) : Color.clear)
+                    )
                 }
+                .buttonStyle(.plain)
+                .onHover { hoveredFooter = $0 ? "settings" : nil }
+                .keyboardShortcut(",", modifiers: .command)
+
+                Spacer()
+
+                Button {
+                    NSApp.terminate(nil)
+                } label: {
+                    Text("Esci")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                        .padding(.horizontal, 10)
+                        .padding(.vertical, 6)
+                        .background(
+                            RoundedRectangle(cornerRadius: 7, style: .continuous)
+                                .fill(hoveredFooter == "quit" ? Color.primary.opacity(0.08) : Color.clear)
+                        )
+                }
+                .buttonStyle(.plain)
+                .onHover { hoveredFooter = $0 ? "quit" : nil }
+                .keyboardShortcut("q", modifiers: .command)
             }
             .padding(.horizontal, 8)
-            .padding(.vertical, 3)
-            .background(Color.primary.opacity(0.06), in: Capsule())
+            .padding(.vertical, 8)
         }
-    }
-
-    private var footerView: some View {
-        HStack {
-            Button(action: onOpenSettings) {
-                Label("Impostazioni…", systemImage: "gearshape")
-            }
-            .buttonStyle(.bordered)
-            .keyboardShortcut(",", modifiers: .command)
-
-            Spacer()
-
-            Button("Esci") {
-                NSApp.terminate(nil)
-            }
-            .buttonStyle(.plain)
-            .foregroundStyle(.secondary)
-            .keyboardShortcut("q", modifiers: .command)
-        }
+        .frame(width: 316)
+        .fixedSize(horizontal: false, vertical: true)
     }
 }

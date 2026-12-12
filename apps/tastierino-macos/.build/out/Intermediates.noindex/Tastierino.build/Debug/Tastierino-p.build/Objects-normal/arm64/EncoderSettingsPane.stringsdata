@@ -4,90 +4,114 @@
     "Localizable": [
       {
         "comment": "",
-        "key": "Encoder & Scorciatoie",
+        "key": "Volume e Muto",
         "location": {
-          "startingColumn": 26,
-          "startingLine": 37
-        }
-      },
-      {
-        "comment": "",
-        "key": "Encoder Rotativo",
-        "location": {
-          "startingColumn": 21,
-          "startingLine": 9
-        }
-      },
-      {
-        "comment": "",
-        "key": "Interazioni Tasti (F13 / F14 / F15)",
-        "location": {
-          "startingColumn": 21,
-          "startingLine": 25
-        }
-      },
-      {
-        "comment": "",
-        "key": "Comportamento predefinito",
-        "location": {
-          "startingColumn": 32,
-          "startingLine": 10
-        }
-      },
-      {
-        "comment": "",
-        "key": "Modificatore + Rotazione per cambiare Reasoning Level",
-        "location": {
-          "startingColumn": 24,
-          "startingLine": 15
-        }
-      },
-      {
-        "comment": "",
-        "key": "Tasto modificatore",
-        "location": {
-          "startingColumn": 24,
+          "startingColumn": 30,
           "startingLine": 17
         }
       },
       {
         "comment": "",
-        "key": "Volume di sistema / Mute",
-        "location": {
-          "startingColumn": 26,
-          "startingLine": 11
-        }
-      },
-      {
-        "comment": "",
-        "key": "1 Tap",
+        "key": "",
         "location": {
           "startingColumn": 32,
-          "startingLine": 26
-        }
-      },
-      {
-        "comment": "",
-        "key": "Hold ≥ 2s",
-        "location": {
-          "startingColumn": 32,
-          "startingLine": 30
-        }
-      },
-      {
-        "comment": "",
-        "key": "Apre l'app / sessione e la segna come letta (LED verde → dimmato)",
-        "location": {
-          "startingColumn": 26,
           "startingLine": 27
         }
       },
       {
         "comment": "",
-        "key": "Scollega manualmente lo slot (feedback rosso 500ms)",
+        "key": "",
         "location": {
-          "startingColumn": 26,
-          "startingLine": 31
+          "startingColumn": 36,
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "Apri e leggi",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 52
+        }
+      },
+      {
+        "comment": "",
+        "key": "Audio (Push-to-Talk)",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 63
+        }
+      },
+      {
+        "comment": "",
+        "key": "Annulla invio",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 74
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 124
+        }
+      },
+      {
+        "comment": "",
+        "key": "⌥M",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 114
+        }
+      },
+      {
+        "comment": "",
+        "key": "⌃⇧D",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 115
+        }
+      },
+      {
+        "comment": "",
+        "key": "⌃⇧V",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 116
+        }
+      },
+      {
+        "comment": "",
+        "key": "⇪ Caps Lock",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 117
+        }
+      },
+      {
+        "comment": "",
+        "key": "⌃M",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 118
+        }
+      },
+      {
+        "comment": "",
+        "key": "⌥Space",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 119
         }
       }
     ]

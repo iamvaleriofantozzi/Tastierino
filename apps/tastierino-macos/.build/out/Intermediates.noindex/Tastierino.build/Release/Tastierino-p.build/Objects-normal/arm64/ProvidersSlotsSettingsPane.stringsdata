@@ -4,50 +4,34 @@
     "Localizable": [
       {
         "comment": "",
-        "key": "Slot & Provider",
+        "key": "",
         "location": {
-          "startingColumn": 26,
-          "startingLine": 66
+          "startingColumn": 20,
+          "startingLine": 76
         }
       },
       {
         "comment": "",
-        "key": "Assegnazione Tasti (Slot 1–3)",
-        "location": {
-          "startingColumn": 21,
-          "startingLine": 12
-        }
-      },
-      {
-        "comment": "",
-        "key": "Provider Desktop",
-        "location": {
-          "startingColumn": 21,
-          "startingLine": 18
-        }
-      },
-      {
-        "comment": "",
-        "key": "Supporta i tab locali Code / Cowork; le chat puramente cloud non espongono hook locali.",
-        "location": {
-          "startingColumn": 25,
-          "startingLine": 49
-        }
-      },
-      {
-        "comment": "",
-        "key": "Dinamico (tutti i provider)",
-        "location": {
-          "startingColumn": 18,
-          "startingLine": 86
-        }
-      },
-      {
-        "comment": "",
-        "key": "Pinnato su %@",
+        "key": "Automatico",
         "location": {
           "startingColumn": 22,
-          "startingLine": 89
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "Solo %@",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 94
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 116
         }
       }
     ]

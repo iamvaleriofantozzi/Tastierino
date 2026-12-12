@@ -46,6 +46,13 @@ public final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegat
         let hosting = NSHostingController(rootView: rootView)
         hosting.sizingOptions = [.preferredContentSize]
         pop.contentViewController = hosting
+        hosting.view.layoutSubtreeIfNeeded()
+        let initialSize = hosting.sizeThatFits(in: NSSize(width: 316, height: CGFloat.greatestFiniteMagnitude))
+        if initialSize.width > 0, initialSize.height > 0 {
+            pop.contentSize = initialSize
+        } else {
+            pop.contentSize = NSSize(width: 316, height: 248)
+        }
         self.popover = pop
 
         container.orchestrator.$slots
@@ -72,6 +79,18 @@ public final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegat
         if popover.isShown {
             popover.performClose(sender)
         } else {
+            if let hosting = popover.contentViewController as? NSHostingController<AnyView> {
+                let size = hosting.sizeThatFits(in: NSSize(width: 316, height: CGFloat.greatestFiniteMagnitude))
+                if size.width > 0, size.height > 0 {
+                    popover.contentSize = size
+                }
+            } else if let vc = popover.contentViewController {
+                vc.view.layoutSubtreeIfNeeded()
+                let fitting = vc.view.fittingSize
+                if fitting.width > 0, fitting.height > 0 {
+                    popover.contentSize = fitting
+                }
+            }
             popover.show(relativeTo: button.bounds, of: button, preferredEdge: .minY)
             popover.contentViewController?.view.window?.makeKey()
         }
@@ -93,14 +112,16 @@ public final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegat
         let hosting = NSHostingController(rootView: settingsView)
 
         let window = NSWindow(
-            contentRect: NSRect(x: 0, y: 0, width: 760, height: 540),
-            styleMask: [.titled, .closable, .miniaturizable, .resizable],
+            contentRect: NSRect(x: 0, y: 0, width: 840, height: 610),
+            styleMask: [.titled, .closable, .miniaturizable, .resizable, .fullSizeContentView],
             backing: .buffered,
             defer: false
         )
-        window.title = "Impostazioni Tastierino"
+        window.title = "Tastierino"
+        window.titlebarAppearsTransparent = true
+        window.toolbarStyle = .unified
         window.contentViewController = hosting
-        window.minSize = NSSize(width: 760, height: 540)
+        window.minSize = NSSize(width: 780, height: 560)
         window.center()
         window.isReleasedWhenClosed = false
         window.delegate = self

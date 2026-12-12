@@ -4,82 +4,18 @@
     "Localizable": [
       {
         "comment": "",
-        "key": "Generale",
-        "location": {
-          "startingColumn": 26,
-          "startingLine": 45
-        }
-      },
-      {
-        "comment": "",
-        "key": "Avvio",
-        "location": {
-          "startingColumn": 21,
-          "startingLine": 11
-        }
-      },
-      {
-        "comment": "",
-        "key": "Notifiche macOS",
-        "location": {
-          "startingColumn": 21,
-          "startingLine": 26
-        }
-      },
-      {
-        "comment": "",
-        "key": "Server Eventi Locale",
-        "location": {
-          "startingColumn": 21,
-          "startingLine": 33
-        }
-      },
-      {
-        "comment": "",
-        "key": "Avvia Tastierino al login",
-        "location": {
-          "startingColumn": 24,
-          "startingLine": 12
-        }
-      },
-      {
-        "comment": "",
-        "key": "Attive solo per Richiede Input e Errore; Completato resta silenzioso via LED.",
-        "location": {
-          "startingColumn": 22,
-          "startingLine": 28
-        }
-      },
-      {
-        "comment": "",
-        "key": "Abilita notifiche selettive",
-        "location": {
-          "startingColumn": 24,
-          "startingLine": 27
-        }
-      },
-      {
-        "comment": "",
-        "key": "Usato dal plugin OpenCode e dagli hook Claude Desktop. Solo loopback locale.",
-        "location": {
-          "startingColumn": 22,
-          "startingLine": 39
-        }
-      },
-      {
-        "comment": "",
-        "key": "Indirizzo",
+        "key": "",
         "location": {
           "startingColumn": 32,
-          "startingLine": 34
+          "startingLine": 22
         }
       },
       {
         "comment": "",
-        "key": "127.0.0.1:%u",
+        "key": "",
         "location": {
-          "startingColumn": 26,
-          "startingLine": 35
+          "startingColumn": 32,
+          "startingLine": 55
         }
       }
     ]

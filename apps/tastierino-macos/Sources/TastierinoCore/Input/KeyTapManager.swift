@@ -5,7 +5,8 @@ import AppKit
 public enum KeyEvent: Equatable, Sendable {
     case singleTap(slot: Int)
     case doubleTap(slot: Int)
-    case longPress(slot: Int)
+    case longPressStart(slot: Int)
+    case longPressEnd(slot: Int)
     case encoderReasoningStep(delta: Int)
 }
 
@@ -20,7 +21,7 @@ public final class KeyTapManager: @unchecked Sendable {
     private static let nxKeyTypeSoundUp: Int32 = 0
     private static let nxKeyTypeSoundDown: Int32 = 1
 
-    private let longPressThreshold: TimeInterval = 2.0
+    private let longPressThreshold: TimeInterval = 0.45
     private let doubleTapWindow: TimeInterval = 0.32
 
     private let lock = NSLock()
@@ -32,7 +33,8 @@ public final class KeyTapManager: @unchecked Sendable {
     private var _encoderModifier: EncoderModifier = .command
     private var _onEvent: (@Sendable (KeyEvent) -> Void)?
 
-    private var keyDownTimestamps: [Int: Date] = [:]
+    private var holdTimers: [Int: DispatchWorkItem] = [:]
+    private var activeLongPressSlots: Set<Int> = []
     private var pendingSingleTapTimers: [Int: DispatchWorkItem] = [:]
     private var tapQueue = DispatchQueue(label: "com.tastierino.keytap.disambiguate")
 
@@ -202,21 +204,42 @@ public final class KeyTapManager: @unchecked Sendable {
 
     private func handleSlotKeyDown(slot: Int) {
         tapQueue.async { [weak self] in
-            self?.keyDownTimestamps[slot] = Date()
+            guard let self else { return }
+            guard self.holdTimers[slot] == nil, !self.activeLongPressSlots.contains(slot) else { return }
+
+            let work = DispatchWorkItem { [weak self] in
+                guard let self else { return }
+                self.holdTimers.removeValue(forKey: slot)
+                self.pendingSingleTapTimers.removeValue(forKey: slot)?.cancel()
+                self.activeLongPressSlots.insert(slot)
+                self.emit(.longPressStart(slot: slot))
+            }
+            self.holdTimers[slot] = work
+            self.tapQueue.asyncAfter(deadline: .now() + self.longPressThreshold, execute: work)
         }
     }
 
     private func handleSlotKeyUp(slot: Int) {
         tapQueue.async { [weak self] in
             guard let self else { return }
-            let now = Date()
-            let downTime = self.keyDownTimestamps.removeValue(forKey: slot) ?? now
-            let duration = now.timeIntervalSince(downTime)
+            self.holdTimers.removeValue(forKey: slot)?.cancel()
 
-            if duration >= self.longPressThreshold {
-                self.emit(.longPress(slot: slot))
+            if self.activeLongPressSlots.remove(slot) != nil {
+                self.emit(.longPressEnd(slot: slot))
+                return
+            }
+
+            if let pending = self.pendingSingleTapTimers.removeValue(forKey: slot) {
+                pending.cancel()
+                self.emit(.doubleTap(slot: slot))
             } else {
-                self.emit(.singleTap(slot: slot))
+                let singleWork = DispatchWorkItem { [weak self] in
+                    guard let self else { return }
+                    self.pendingSingleTapTimers.removeValue(forKey: slot)
+                    self.emit(.singleTap(slot: slot))
+                }
+                self.pendingSingleTapTimers[slot] = singleWork
+                self.tapQueue.asyncAfter(deadline: .now() + self.doubleTapWindow, execute: singleWork)
             }
         }
     }

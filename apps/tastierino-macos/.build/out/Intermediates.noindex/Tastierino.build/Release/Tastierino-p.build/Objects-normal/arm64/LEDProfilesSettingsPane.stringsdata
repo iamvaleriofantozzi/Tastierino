@@ -4,50 +4,26 @@
     "Localizable": [
       {
         "comment": "",
-        "key": "LED & Profili",
+        "key": "Testa luci",
         "location": {
-          "startingColumn": 26,
-          "startingLine": 99
+          "startingColumn": 28,
+          "startingLine": 27
         }
       },
       {
         "comment": "",
-        "key": "Profilo Attivo",
+        "key": "",
         "location": {
-          "startingColumn": 21,
-          "startingLine": 16
+          "startingColumn": 32,
+          "startingLine": 49
         }
       },
       {
         "comment": "",
-        "key": "Profili Custom Salvati",
-        "location": {
-          "startingColumn": 25,
-          "startingLine": 55
-        }
-      },
-      {
-        "comment": "",
-        "key": "Personalizzazione Stati — %@",
-        "location": {
-          "startingColumn": 29,
-          "startingLine": 88
-        }
-      },
-      {
-        "comment": "",
-        "key": "Profilo LED",
-        "location": {
-          "startingColumn": 24,
-          "startingLine": 17
-        }
-      },
-      {
-        "comment": "",
-        "key": "Luminosità Globale",
+        "key": "Luminosità",
         "location": {
           "startingColumn": 30,
-          "startingLine": 30
+          "startingLine": 66
         }
       },
       {
@@ -55,47 +31,39 @@
         "key": "%lld%%",
         "location": {
           "startingColumn": 30,
-          "startingLine": 32
+          "startingLine": 87
         }
       },
       {
         "comment": "",
-        "key": "Testa sui LED",
+        "key": "",
         "location": {
-          "startingColumn": 28,
-          "startingLine": 47
+          "startingColumn": 40,
+          "startingLine": 101
+        }
+      },
+      {
+        "comment": "",
+        "key": "Nuovo profilo",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 119
+        }
+      },
+      {
+        "comment": "",
+        "key": "Elimina profilo",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 129
         }
       },
       {
         "comment": "",
         "key": "Nome profilo",
         "location": {
-          "startingColumn": 35,
-          "startingLine": 83
-        }
-      },
-      {
-        "comment": "",
-        "key": "Profilo Custom",
-        "location": {
-          "startingColumn": 32,
-          "startingLine": 57
-        }
-      },
-      {
-        "comment": "",
-        "key": "Crea nuovo profilo custom",
-        "location": {
-          "startingColumn": 31,
-          "startingLine": 71
-        }
-      },
-      {
-        "comment": "",
-        "key": "Elimina profilo custom",
-        "location": {
-          "startingColumn": 31,
-          "startingLine": 79
+          "startingColumn": 43,
+          "startingLine": 136
         }
       },
       {
@@ -103,15 +71,15 @@
         "key": "",
         "location": {
           "startingColumn": 33,
-          "startingLine": 138
+          "startingLine": 191
         }
       },
       {
         "comment": "",
-        "key": "Modalità",
+        "key": "",
         "location": {
           "startingColumn": 24,
-          "startingLine": 141
+          "startingLine": 195
         }
       },
       {
@@ -119,7 +87,7 @@
         "key": "Spento",
         "location": {
           "startingColumn": 26,
-          "startingLine": 142
+          "startingLine": 196
         }
       },
       {
@@ -127,23 +95,23 @@
         "key": "Fisso",
         "location": {
           "startingColumn": 26,
-          "startingLine": 143
+          "startingLine": 197
         }
       },
       {
         "comment": "",
-        "key": "Breathing",
+        "key": "Onda",
         "location": {
           "startingColumn": 26,
-          "startingLine": 144
+          "startingLine": 198
         }
       },
       {
         "comment": "",
-        "key": "Luminosità",
+        "key": "Intensità",
         "location": {
           "startingColumn": 26,
-          "startingLine": 152
+          "startingLine": 207
         }
       },
       {
@@ -151,23 +119,15 @@
         "key": "%lld%%",
         "location": {
           "startingColumn": 26,
-          "startingLine": 163
+          "startingLine": 219
         }
       },
       {
         "comment": "",
-        "key": "Periodo",
+        "key": "Velocità",
         "location": {
           "startingColumn": 26,
-          "startingLine": 172
-        }
-      },
-      {
-        "comment": "",
-        "key": "%u ms",
-        "location": {
-          "startingColumn": 26,
-          "startingLine": 183
+          "startingLine": 229
         }
       }
     ]

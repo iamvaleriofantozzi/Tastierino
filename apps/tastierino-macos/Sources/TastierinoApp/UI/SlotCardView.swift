@@ -7,145 +7,118 @@ struct SlotCardView: View {
     let onFocus: () -> Void
     let onUnbind: () -> Void
 
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
-
-    private var keyLabel: String {
-        switch slot.index {
-        case 0: return "F13"
-        case 1: return "F14"
-        case 2: return "F15"
-        default: return "F\(13 + slot.index)"
-        }
-    }
+    @State private var isHovered = false
+    @State private var isPressed = false
 
     private var style: LEDStateStyle {
         profile.style(for: slot.effectiveState)
     }
 
-    private var swiftUIColor: Color {
-        switch style.mode {
-        case .off:
-            return Color.secondary.opacity(0.25)
-        case .solid, .breath:
-            return Color(
-                red: Double(style.color.r) / 255.0,
-                green: Double(style.color.g) / 255.0,
-                blue: Double(style.color.b) / 255.0
-            )
-        }
-    }
-
-    private var breathingPeriodSeconds: Double? {
-        if case .breath(let periodMs, _) = style.mode {
-            return max(Double(periodMs) / 1000.0, 0.5)
-        }
-        return nil
-    }
-
     private var stateLabel: String {
         switch slot.effectiveState {
-        case .free: return "Libero"
-        case .bound: return "Collegato"
-        case .generating: return "In elaborazione…"
-        case .needsInput: return "Richiede input"
+        case .free: return "Disponibile"
+        case .bound: return "Letto"
+        case .generating: return "Al lavoro…"
+        case .needsInput: return "Richiede attenzione"
         case .done: return "Completato"
         case .aborted: return "Interrotto"
         }
     }
 
+    private var stateAccentColor: Color {
+        switch slot.effectiveState {
+        case .needsInput: return .orange
+        case .aborted: return .red
+        case .done: return .green
+        default: return .secondary
+        }
+    }
+
     var body: some View {
-        HStack(spacing: 10) {
-            ledIndicator
-                .frame(width: 16, height: 16)
+        HStack(spacing: 12) {
+            // Fixed-width aligned LED column
+            LiquidLEDOrb(style: style, size: 10)
+                .frame(width: 22, height: 22)
 
+            // Clean two-line text stack
             VStack(alignment: .leading, spacing: 2) {
-                HStack(spacing: 6) {
-                    Text(keyLabel)
-                        .font(.caption2.monospaced().weight(.semibold))
-                        .padding(.horizontal, 5)
-                        .padding(.vertical, 1)
-                        .background(Color.primary.opacity(0.08), in: RoundedRectangle(cornerRadius: 4, style: .continuous))
-
-                    if let session = slot.session {
-                        Label(session.provider.displayName, systemImage: session.provider.sfSymbol)
-                            .font(.caption.weight(.medium))
-                            .foregroundStyle(.secondary)
-                    } else {
-                        Text("Libero")
-                            .font(.caption.weight(.medium))
-                            .foregroundStyle(.secondary)
-                    }
-
-                    if case .pinned = slot.mode {
-                        Image(systemName: "pin.fill")
-                            .font(.caption2)
-                            .foregroundStyle(.secondary)
-                            .help("Slot pinnato")
-                    }
-
-                    Spacer(minLength: 4)
-
-                    if slot.session?.unread == true {
-                        Circle()
-                            .fill(Color.accentColor)
-                            .frame(width: 6, height: 6)
-                    }
-                }
-
                 if let session = slot.session {
                     Text(session.title)
                         .font(.subheadline.weight(.medium))
+                        .foregroundStyle(.primary)
                         .lineLimit(1)
                         .truncationMode(.tail)
-                    Text(stateLabel)
-                        .font(.caption2)
-                        .foregroundStyle(slot.effectiveState.triggersNotification ? .orange : .secondary)
+
+                    HStack(spacing: 4) {
+                        Text(session.provider.displayName)
+                            .foregroundStyle(.secondary)
+                        Text("·")
+                            .foregroundStyle(.tertiary)
+                        Text(stateLabel)
+                            .foregroundStyle(stateAccentColor)
+
+                        if case .pinned = slot.mode {
+                            Image(systemName: "pin.fill")
+                                .font(.system(size: 8.5))
+                                .foregroundStyle(.tertiary)
+                                .padding(.leading, 2)
+                        }
+                    }
+                    .font(.caption)
+                    .lineLimit(1)
                 } else {
-                    Text("Nessuna sessione attiva")
+                    Text("Tasto \(slot.index + 1)")
+                        .font(.subheadline.weight(.medium))
+                        .foregroundStyle(.secondary)
+                    Text("Disponibile")
                         .font(.caption)
                         .foregroundStyle(.tertiary)
                 }
             }
 
-            if slot.session != nil {
-                Button(action: onUnbind) {
-                    Image(systemName: "xmark.circle.fill")
-                        .symbolRenderingMode(.hierarchical)
-                        .foregroundStyle(.secondary)
+            Spacer(minLength: 8)
+
+            // Fixed trailing slot for unread dot or hover dismiss
+            ZStack {
+                if slot.session != nil && isHovered {
+                    Button(action: onUnbind) {
+                        Image(systemName: "xmark")
+                            .font(.system(size: 9.5, weight: .semibold))
+                            .foregroundStyle(.secondary)
+                            .frame(width: 20, height: 20)
+                            .background(Color.primary.opacity(0.08), in: Circle())
+                    }
+                    .buttonStyle(.plain)
+                    .help("Scollega")
+                } else if slot.session?.unread == true {
+                    Circle()
+                        .fill(Color.accentColor)
+                        .frame(width: 7, height: 7)
                 }
-                .buttonStyle(.plain)
-                .help("Scollega slot")
             }
+            .frame(width: 22, height: 22)
         }
         .padding(.horizontal, 10)
         .padding(.vertical, 8)
-        .background(Color.primary.opacity(0.045), in: RoundedRectangle(cornerRadius: 10, style: .continuous))
-        .contentShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(
+            RoundedRectangle(cornerRadius: 9, style: .continuous)
+                .fill(isHovered && slot.session != nil ? Color.primary.opacity(0.065) : Color.clear)
+        )
+        .scaleEffect(isPressed ? 0.985 : 1.0)
+        .contentShape(RoundedRectangle(cornerRadius: 9, style: .continuous))
         .onTapGesture {
-            if slot.session != nil {
-                onFocus()
+            guard slot.session != nil else { return }
+            withAnimation(LiquidMotion.interactive) { isPressed = true }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.08) {
+                withAnimation(LiquidMotion.interactive) { isPressed = false }
             }
+            onFocus()
         }
-    }
-
-    @ViewBuilder
-    private var ledIndicator: some View {
-        if let period = breathingPeriodSeconds, !reduceMotion {
-            TimelineView(.periodic(from: .now, by: 0.05)) { context in
-                let t = context.date.timeIntervalSinceReferenceDate
-                let wave = 0.5 * (1.0 + sin((2.0 * .pi / period) * t))
-                let opacity = 0.3 + 0.7 * wave
-                Circle()
-                    .fill(swiftUIColor)
-                    .frame(width: 11, height: 11)
-                    .opacity(opacity)
-                    .shadow(color: swiftUIColor.opacity(0.6 * opacity), radius: 3)
+        .onHover { hovering in
+            withAnimation(.easeOut(duration: 0.14)) {
+                isHovered = hovering
             }
-        } else {
-            Circle()
-                .fill(swiftUIColor)
-                .frame(width: 11, height: 11)
-                .shadow(color: style.mode == .off ? .clear : swiftUIColor.opacity(0.6), radius: 3)
         }
     }
 }

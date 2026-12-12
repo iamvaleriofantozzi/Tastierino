@@ -4,234 +4,138 @@
     "Localizable": [
       {
         "comment": "",
-        "key": "Hardware & Diagnostica",
+        "key": "Dettagli tecnici e debug",
         "location": {
-          "startingColumn": 26,
-          "startingLine": 117
-        }
-      },
-      {
-        "comment": "",
-        "key": "Macropad CH552 (Raw HID v7)",
-        "location": {
-          "startingColumn": 21,
-          "startingLine": 11
-        }
-      },
-      {
-        "comment": "",
-        "key": "Permessi macOS",
-        "location": {
-          "startingColumn": 21,
-          "startingLine": 52
-        }
-      },
-      {
-        "comment": "",
-        "key": "Endpoint Eventi Locale & CLI",
-        "location": {
-          "startingColumn": 21,
-          "startingLine": 76
-        }
-      },
-      {
-        "comment": "",
-        "key": "Debug & Logging",
-        "location": {
-          "startingColumn": 21,
-          "startingLine": 93
-        }
-      },
-      {
-        "comment": "",
-        "key": "Ping: %@",
-        "location": {
-          "startingColumn": 26,
-          "startingLine": 46
-        }
-      },
-      {
-        "comment": "",
-        "key": "Stato connessione",
-        "location": {
-          "startingColumn": 32,
-          "startingLine": 12
-        }
-      },
-      {
-        "comment": "",
-        "key": "USB VID : PID",
-        "location": {
-          "startingColumn": 32,
-          "startingLine": 21
-        }
-      },
-      {
-        "comment": "",
-        "key": "Firmware",
-        "location": {
-          "startingColumn": 32,
-          "startingLine": 27
+          "startingColumn": 33,
+          "startingLine": 95
         }
       },
       {
         "comment": "",
         "key": "Connesso",
         "location": {
-          "startingColumn": 65,
-          "startingLine": 17
+          "startingColumn": 69,
+          "startingLine": 27
         }
       },
       {
         "comment": "",
         "key": "Disconnesso",
         "location": {
-          "startingColumn": 78,
-          "startingLine": 17
+          "startingColumn": 82,
+          "startingLine": 27
         }
       },
       {
         "comment": "",
-        "key": "1189 : 8890 (UsagePage 0xFF60)",
+        "key": "Testa luci",
         "location": {
-          "startingColumn": 26,
-          "startingLine": 22
+          "startingColumn": 36,
+          "startingLine": 36
         }
       },
       {
         "comment": "",
-        "key": "Ping Hardware",
+        "key": "Ping",
         "location": {
-          "startingColumn": 28,
-          "startingLine": 34
+          "startingColumn": 36,
+          "startingLine": 43
         }
       },
       {
         "comment": "",
-        "key": "Test Wave LED",
-        "location": {
-          "startingColumn": 28,
-          "startingLine": 39
-        }
-      },
-      {
-        "comment": "",
-        "key": "Notifiche macOS",
-        "location": {
-          "startingColumn": 26,
-          "startingLine": 66
-        }
-      },
-      {
-        "comment": "",
-        "key": "Richiedi / Apri Impostazioni",
-        "location": {
-          "startingColumn": 28,
-          "startingLine": 68
-        }
-      },
-      {
-        "comment": "",
-        "key": "Stato server",
+        "key": "Apri",
         "location": {
           "startingColumn": 32,
-          "startingLine": 77
+          "startingLine": 85
         }
       },
       {
         "comment": "",
-        "key": "URL",
+        "key": "1189 : 8890",
         "location": {
-          "startingColumn": 32,
-          "startingLine": 81
+          "startingColumn": 38,
+          "startingLine": 105
         }
       },
       {
         "comment": "",
-        "key": "CLI",
+        "key": "127.0.0.1:%u",
         "location": {
-          "startingColumn": 32,
-          "startingLine": 86
-        }
-      },
-      {
-        "comment": "",
-        "key": "Attivo",
-        "location": {
-          "startingColumn": 59,
-          "startingLine": 78
+          "startingColumn": 71,
+          "startingLine": 111
         }
       },
       {
         "comment": "",
         "key": "Non attivo",
         "location": {
-          "startingColumn": 70,
-          "startingLine": 78
-        }
-      },
-      {
-        "comment": "",
-        "key": "http://127.0.0.1:%u/v1/events",
-        "location": {
-          "startingColumn": 26,
-          "startingLine": 82
+          "startingColumn": 123,
+          "startingLine": 111
         }
       },
       {
         "comment": "",
         "key": "tastierino-cli status",
         "location": {
-          "startingColumn": 26,
-          "startingLine": 87
+          "startingColumn": 42,
+          "startingLine": 118
         }
       },
       {
         "comment": "",
-        "key": "Abilita Debug Logging",
+        "key": "Copia comando",
         "location": {
-          "startingColumn": 24,
-          "startingLine": 94
+          "startingColumn": 43,
+          "startingLine": 133
         }
       },
       {
         "comment": "",
-        "key": "File di log",
+        "key": "",
         "location": {
-          "startingColumn": 32,
-          "startingLine": 95
+          "startingColumn": 40,
+          "startingLine": 138
         }
       },
       {
         "comment": "",
-        "key": "Apri file di log",
+        "key": "Apri log",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 145
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pulisci",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 155
+        }
+      },
+      {
+        "comment": "",
+        "key": "Abilita",
         "location": {
           "startingColumn": 28,
-          "startingLine": 103
+          "startingLine": 192
         }
       },
       {
         "comment": "",
-        "key": "Pulisci log",
+        "key": "Attivo",
         "location": {
-          "startingColumn": 28,
-          "startingLine": 110
+          "startingColumn": 36,
+          "startingLine": 187
         }
       },
       {
         "comment": "",
-        "key": "Concesso",
+        "key": "Richiesto",
         "location": {
-          "startingColumn": 28,
-          "startingLine": 129
-        }
-      },
-      {
-        "comment": "",
-        "key": "Mancante",
-        "location": {
-          "startingColumn": 41,
-          "startingLine": 129
+          "startingColumn": 47,
+          "startingLine": 187
         }
       }
     ]

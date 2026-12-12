@@ -10,7 +10,7 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			EQnijuXHWAUHRAgQnDViaseLNkw=
+			WIcXLKh70OKSK5UavGgH3Jq1Afk=
 			</data>
 			<key>requirement</key>
 			<string>identifier "tastierino-cli" and anchor apple generic and certificate leaf[subject.CN] = "Apple Development: valeriofantozzi@me.com (8MUT4RFT5Z)" and certificate 1[field.1.2.840.113635.100.6.2.1] /* exists */</string>

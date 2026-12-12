@@ -116,6 +116,16 @@
     "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/TastierinoCore-t.build/Objects-normal/arm64/SlotOrchestrator.swiftdeps",
     "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/TastierinoCore-t.build/Objects-normal/arm64/SlotOrchestrator~partial.swiftmodule"
   },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Input/VoiceTriggerController.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/TastierinoCore-t.build/Objects-normal/arm64/VoiceTriggerController.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/TastierinoCore-t.build/Objects-normal/arm64/VoiceTriggerController.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/TastierinoCore-t.build/Objects-normal/arm64/VoiceTriggerController.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/TastierinoCore-t.build/Objects-normal/arm64/VoiceTriggerController.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/TastierinoCore-t.build/Objects-normal/arm64/VoiceTriggerController.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/TastierinoCore-t.build/Objects-normal/arm64/VoiceTriggerController.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/TastierinoCore-t.build/Objects-normal/arm64/VoiceTriggerController.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/TastierinoCore-t.build/Objects-normal/arm64/VoiceTriggerController~partial.swiftmodule"
+  },
   "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoCore/Notifications/NotificationManager.swift" : {
     "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/TastierinoCore-t.build/Objects-normal/arm64/NotificationManager.swiftconstvalues",
     "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/TastierinoCore-t.build/Objects-normal/arm64/NotificationManager.d",

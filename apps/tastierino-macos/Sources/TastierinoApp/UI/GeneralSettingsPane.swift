@@ -7,42 +7,60 @@ struct GeneralSettingsPane: View {
     @State private var loginItemError: String?
 
     var body: some View {
-        Form {
-            Section("Avvio") {
-                Toggle("Avvia Tastierino al login", isOn: Binding(
-                    get: { configStore.config.launchAtLogin },
-                    set: { newValue in
-                        configStore.config.launchAtLogin = newValue
-                        updateLoginItem(enabled: newValue)
+        ScrollView {
+            VStack(alignment: .leading, spacing: 22) {
+                ApplePageHeader(
+                    title: "Generale",
+                    subtitle: "Comportamento di avvio e preferenze di notifica."
+                )
+
+                AppleSettingsGroup("Sistema") {
+                    AppleSettingsRow(
+                        "Apri al login",
+                        subtitle: "Avvia automaticamente Tastierino quando accendi il Mac."
+                    ) {
+                        Toggle("", isOn: Binding(
+                            get: { configStore.config.launchAtLogin },
+                            set: { newValue in
+                                configStore.config.launchAtLogin = newValue
+                                updateLoginItem(enabled: newValue)
+                            }
+                        ))
+                        .labelsHidden()
+                        .toggleStyle(.switch)
                     }
-                ))
-                if let loginItemError {
-                    Text(loginItemError)
-                        .font(.caption)
-                        .foregroundStyle(.red)
+
+                    if let loginItemError {
+                        AppleRowDivider()
+                        HStack(spacing: 6) {
+                            Image(systemName: "exclamationmark.triangle.fill")
+                                .foregroundStyle(.red)
+                            Text(loginItemError)
+                                .font(.caption)
+                                .foregroundStyle(.red)
+                        }
+                        .padding(.horizontal, 14)
+                        .padding(.vertical, 10)
+                    }
+                }
+
+                AppleSettingsGroup(
+                    "Notifiche",
+                    footer: "Le notifiche macOS appaiono solo quando un assistente richiede attenzione o si interrompe. Il completamento rimane silenzioso tramite i LED."
+                ) {
+                    AppleSettingsRow(
+                        "Notifiche intelligenti",
+                        subtitle: "Avvisa solo quando è richiesto il tuo intervento."
+                    ) {
+                        Toggle("", isOn: $configStore.config.notificationsEnabled)
+                            .labelsHidden()
+                            .toggleStyle(.switch)
+                    }
                 }
             }
-
-            Section("Notifiche macOS") {
-                Toggle("Abilita notifiche selettive", isOn: $configStore.config.notificationsEnabled)
-                Text("Attive solo per Richiede Input e Errore; Completato resta silenzioso via LED.")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-            }
-
-            Section("Server Eventi Locale") {
-                LabeledContent("Indirizzo") {
-                    Text("127.0.0.1:\(configStore.config.localServerPort)")
-                        .font(.body.monospaced())
-                        .foregroundStyle(.secondary)
-                }
-                Text("Usato dal plugin OpenCode e dagli hook Claude Desktop. Solo loopback locale.")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-            }
+            .padding(28)
+            .frame(maxWidth: 640, alignment: .leading)
         }
-        .formStyle(.grouped)
-        .navigationTitle("Generale")
     }
 
     private func updateLoginItem(enabled: Bool) {
@@ -54,7 +72,7 @@ struct GeneralSettingsPane: View {
             }
             loginItemError = nil
         } catch {
-            loginItemError = "Impossibile aggiornare l'elemento di login: \(error.localizedDescription)"
+            loginItemError = "Impossibile aggiornare l'avvio al login: \(error.localizedDescription)"
         }
     }
 }

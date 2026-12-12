@@ -76,6 +76,16 @@
     "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LEDProfilesSettingsPane.swiftdeps",
     "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LEDProfilesSettingsPane~partial.swiftmodule"
   },
+  "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/UI/LiquidGlassTheme.swift" : {
+    "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme.swiftconstvalues",
+    "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme.d",
+    "diagnostics" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme.dia",
+    "index-unit-output-path" : "/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme.o",
+    "llvm-bc" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme.bc",
+    "object" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme.o",
+    "swift-dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme.swiftdeps",
+    "swiftmodule" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/LiquidGlassTheme~partial.swiftmodule"
+  },
   "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/Sources/TastierinoApp/UI/MenuBarPopoverView.swift" : {
     "const-values" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/MenuBarPopoverView.swiftconstvalues",
     "dependencies" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos/.build/out/Intermediates.noindex/Tastierino.build/Debug/Tastierino-p.build/Objects-normal/arm64/MenuBarPopoverView.d",

@@ -1,4 +1,5 @@
 import Foundation
+import AppKit
 import SQLite3
 
 public final class CodexProvider: AgentProvider, @unchecked Sendable {
@@ -43,6 +44,18 @@ public final class CodexProvider: AgentProvider, @unchecked Sendable {
     }
 
     public func focus(session: AgentSession) {
+        if let url = URL(string: "codex://threads/\(session.nativeSessionId)") {
+            DispatchQueue.main.async {
+                if NSWorkspace.shared.open(url) {
+                    return
+                }
+                DesktopAppFocuser.focusApp(
+                    bundleIdentifiers: ["com.openai.codex", "com.openai.codex.desktop"],
+                    appNames: ["Codex"]
+                )
+            }
+            return
+        }
         DesktopAppFocuser.focusApp(
             bundleIdentifiers: ["com.openai.codex", "com.openai.codex.desktop"],
             appNames: ["Codex"]

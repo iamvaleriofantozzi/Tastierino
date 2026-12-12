@@ -5,11 +5,11 @@
       "name" : "Tastierino",
       "path" : "/Users/valeriofantozzi/Developer/Personal🦄/Tastierino/apps/tastierino-macos",
       "projects" : [
-        "27244b2ae0120e44a47b03bb94dd75a8cb0b8a2e750f1a63ae14b78817a41cd0",
+        "43514e12baaf6ce7338645c4928e5e62e18ed74b7547b9a569d389e02915d5db",
         "0e099a62fe4f7400d6878e35dfc6e216ecf1a0fc67f58e589346072eedf74bd1"
       ]
     },
-    "signature" : "13f0281a8aefa8283e938d0853f7a1c276f0adc88510c17a6ad6e1b1a280de1c",
+    "signature" : "136f29618d27be43674e5ff180ae02f8b56264bbf06d795bd3ea454e969b6f08",
     "type" : "workspace"
   },
   {
@@ -331,6 +331,14 @@
               {
                 "fileType" : "sourcecode.swift",
                 "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_3::REF_7",
+                "name" : "UI/LiquidGlassTheme.swift",
+                "path" : "UI/LiquidGlassTheme.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_3::REF_8",
                 "name" : "UI/MenuBarPopoverView.swift",
                 "path" : "UI/MenuBarPopoverView.swift",
                 "sourceTree" : "<group>",
@@ -338,7 +346,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_3::REF_8",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_3::REF_9",
                 "name" : "UI/ProvidersSlotsSettingsPane.swift",
                 "path" : "UI/ProvidersSlotsSettingsPane.swift",
                 "sourceTree" : "<group>",
@@ -346,7 +354,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_3::REF_9",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_3::REF_10",
                 "name" : "UI/SettingsWindowView.swift",
                 "path" : "UI/SettingsWindowView.swift",
                 "sourceTree" : "<group>",
@@ -354,7 +362,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_3::REF_10",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_3::REF_11",
                 "name" : "UI/SlotCardView.swift",
                 "path" : "UI/SlotCardView.swift",
                 "sourceTree" : "<group>",
@@ -477,6 +485,14 @@
               {
                 "fileType" : "sourcecode.swift",
                 "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_11",
+                "name" : "Input/VoiceTriggerController.swift",
+                "path" : "Input/VoiceTriggerController.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_12",
                 "name" : "Notifications/NotificationManager.swift",
                 "path" : "Notifications/NotificationManager.swift",
                 "sourceTree" : "<group>",
@@ -484,7 +500,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_12",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_13",
                 "name" : "Providers/AgentProvider.swift",
                 "path" : "Providers/AgentProvider.swift",
                 "sourceTree" : "<group>",
@@ -492,7 +508,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_13",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_14",
                 "name" : "Providers/AntigravityProvider.swift",
                 "path" : "Providers/AntigravityProvider.swift",
                 "sourceTree" : "<group>",
@@ -500,7 +516,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_14",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_15",
                 "name" : "Providers/ClaudeDesktopProvider.swift",
                 "path" : "Providers/ClaudeDesktopProvider.swift",
                 "sourceTree" : "<group>",
@@ -508,7 +524,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_15",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_16",
                 "name" : "Providers/CodexProvider.swift",
                 "path" : "Providers/CodexProvider.swift",
                 "sourceTree" : "<group>",
@@ -516,7 +532,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_16",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_17",
                 "name" : "Providers/FSEventsWatcher.swift",
                 "path" : "Providers/FSEventsWatcher.swift",
                 "sourceTree" : "<group>",
@@ -524,7 +540,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_17",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_18",
                 "name" : "Providers/LocalEventServer.swift",
                 "path" : "Providers/LocalEventServer.swift",
                 "sourceTree" : "<group>",
@@ -532,7 +548,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_18",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_19",
                 "name" : "Providers/OpenCodeProvider.swift",
                 "path" : "Providers/OpenCodeProvider.swift",
                 "sourceTree" : "<group>",
@@ -540,7 +556,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_19",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_20",
                 "name" : "Providers/ProviderInstaller.swift",
                 "path" : "Providers/ProviderInstaller.swift",
                 "sourceTree" : "<group>",
@@ -646,6 +662,14 @@
               {
                 "fileType" : "sourcecode.swift",
                 "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_11",
+                "name" : "Input/VoiceTriggerController.swift",
+                "path" : "Input/VoiceTriggerController.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_12",
                 "name" : "Notifications/NotificationManager.swift",
                 "path" : "Notifications/NotificationManager.swift",
                 "sourceTree" : "<group>",
@@ -653,7 +677,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_12",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_13",
                 "name" : "Providers/AgentProvider.swift",
                 "path" : "Providers/AgentProvider.swift",
                 "sourceTree" : "<group>",
@@ -661,7 +685,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_13",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_14",
                 "name" : "Providers/AntigravityProvider.swift",
                 "path" : "Providers/AntigravityProvider.swift",
                 "sourceTree" : "<group>",
@@ -669,7 +693,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_14",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_15",
                 "name" : "Providers/ClaudeDesktopProvider.swift",
                 "path" : "Providers/ClaudeDesktopProvider.swift",
                 "sourceTree" : "<group>",
@@ -677,7 +701,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_15",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_16",
                 "name" : "Providers/CodexProvider.swift",
                 "path" : "Providers/CodexProvider.swift",
                 "sourceTree" : "<group>",
@@ -685,7 +709,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_16",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_17",
                 "name" : "Providers/FSEventsWatcher.swift",
                 "path" : "Providers/FSEventsWatcher.swift",
                 "sourceTree" : "<group>",
@@ -693,7 +717,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_17",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_18",
                 "name" : "Providers/LocalEventServer.swift",
                 "path" : "Providers/LocalEventServer.swift",
                 "sourceTree" : "<group>",
@@ -701,7 +725,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_18",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_19",
                 "name" : "Providers/OpenCodeProvider.swift",
                 "path" : "Providers/OpenCodeProvider.swift",
                 "sourceTree" : "<group>",
@@ -709,7 +733,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_19",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_20",
                 "name" : "Providers/ProviderInstaller.swift",
                 "path" : "Providers/ProviderInstaller.swift",
                 "sourceTree" : "<group>",
@@ -783,6 +807,14 @@
               {
                 "fileType" : "sourcecode.swift",
                 "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_7::REF_7",
+                "name" : "UI/LiquidGlassTheme.swift",
+                "path" : "UI/LiquidGlassTheme.swift",
+                "sourceTree" : "<group>",
+                "type" : "file"
+              },
+              {
+                "fileType" : "sourcecode.swift",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_7::REF_8",
                 "name" : "UI/MenuBarPopoverView.swift",
                 "path" : "UI/MenuBarPopoverView.swift",
                 "sourceTree" : "<group>",
@@ -790,7 +822,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_7::REF_8",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_7::REF_9",
                 "name" : "UI/ProvidersSlotsSettingsPane.swift",
                 "path" : "UI/ProvidersSlotsSettingsPane.swift",
                 "sourceTree" : "<group>",
@@ -798,7 +830,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_7::REF_9",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_7::REF_10",
                 "name" : "UI/SettingsWindowView.swift",
                 "path" : "UI/SettingsWindowView.swift",
                 "sourceTree" : "<group>",
@@ -806,7 +838,7 @@
               },
               {
                 "fileType" : "sourcecode.swift",
-                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_7::REF_10",
+                "guid" : "PACKAGE:tastierino-macos::MAINGROUP::REF_7::REF_11",
                 "name" : "UI/SlotCardView.swift",
                 "path" : "UI/SlotCardView.swift",
                 "sourceTree" : "<group>",
@@ -853,16 +885,16 @@
         "3f72c76fa79019aa80d8e2e3d46bc9ff74a022521448ce34baa24439b900157f",
         "71a67fade1cca0b6f74bbe244081ebf8eb4350e5cd840684e55f0d170931d4e3",
         "3f8680d50f97f678a631e3e13a6094712bb1892eb16b11fe3fc405a5e2350d98",
-        "f87100c3852e22ff735f989b316b786d5a4993be20f92795428b65c3486c22a8",
+        "d0fc1d3e8e9a629e56e0caad6ee443f91ae85fe8ccf790e1655cbaedcfdc39b3",
         "dae4bd3a8d850cd77bfdd8e4e1d577b325166753105574793c2eb02854a82092",
-        "5e8a08dc9d731f19f488fbf3ef749719383d7b10b6a74a6d45ba84cbaf5fb79d",
-        "f2f11e8ade4769842642a7da2251bfeb016bb3dda56e130bbe324b865eb9c4b2",
-        "65a8e0164e8802cdfaebf56660888339fb21e93130a16f4a42a83bca0f584bdf",
+        "2bc2ce2414857932ff73be6be91de36db06c6f56c25d6653e73763ca00c0f736",
+        "1cd396a0074944f309ac5d5b5a4796368245eb82cfd8efd0b51d46d1c508f31c",
+        "0066a2b6b220727277647c608d0a8d3e91307afa5a08a3dc3d8c0fff589a197d",
         "d5d781efcce1ae4229e2fcd8105b7d82105160df6bb4e78bff762c49b794a5b0",
         "9dc4bf562a4cfb217ee9cc7f65ec5fe544dfc8b5a28207707bc97e3cd965b380"
       ]
     },
-    "signature" : "27244b2ae0120e44a47b03bb94dd75a8cb0b8a2e750f1a63ae14b78817a41cd0",
+    "signature" : "43514e12baaf6ce7338645c4928e5e62e18ed74b7547b9a569d389e02915d5db",
     "type" : "project"
   },
   {
@@ -1579,6 +1611,15 @@
 
               ],
               "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:tastierino-macos::MAINGROUP::REF_3::REF_11",
+              "guid" : "PACKAGE-PRODUCT:tastierino-macos_Tastierino.Tastierino::BUILDPHASE_0::11",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
             }
           ],
           "guid" : "PACKAGE-PRODUCT:tastierino-macos_Tastierino.Tastierino::BUILDPHASE_0",
@@ -1622,7 +1663,7 @@
       "productTypeIdentifier" : "com.apple.product-type.tool",
       "type" : "standard"
     },
-    "signature" : "f87100c3852e22ff735f989b316b786d5a4993be20f92795428b65c3486c22a8",
+    "signature" : "d0fc1d3e8e9a629e56e0caad6ee443f91ae85fe8ccf790e1655cbaedcfdc39b3",
     "type" : "target"
   },
   {
@@ -2143,6 +2184,15 @@
 
               ],
               "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:tastierino-macos::MAINGROUP::REF_5::REF_20",
+              "guid" : "PACKAGE-TARGET:TastierinoCore::BUILDPHASE_0::20",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
             }
           ],
           "guid" : "PACKAGE-TARGET:TastierinoCore::BUILDPHASE_0",
@@ -2169,7 +2219,7 @@
       "productTypeIdentifier" : "org.swift.product-type.library.static",
       "type" : "standard"
     },
-    "signature" : "5e8a08dc9d731f19f488fbf3ef749719383d7b10b6a74a6d45ba84cbaf5fb79d",
+    "signature" : "2bc2ce2414857932ff73be6be91de36db06c6f56c25d6653e73763ca00c0f736",
     "type" : "target"
   },
   {
@@ -2431,6 +2481,15 @@
 
               ],
               "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:tastierino-macos::MAINGROUP::REF_7::REF_11",
+              "guid" : "PACKAGE-TARGET:TastierinoApp--47A52FE8046AE9B0-testable::BUILDPHASE_0::11",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
             }
           ],
           "guid" : "PACKAGE-TARGET:TastierinoApp--47A52FE8046AE9B0-testable::BUILDPHASE_0",
@@ -2461,7 +2520,7 @@
       "productTypeIdentifier" : "org.swift.product-type.common.object",
       "type" : "standard"
     },
-    "signature" : "65a8e0164e8802cdfaebf56660888339fb21e93130a16f4a42a83bca0f584bdf",
+    "signature" : "0066a2b6b220727277647c608d0a8d3e91307afa5a08a3dc3d8c0fff589a197d",
     "type" : "target"
   },
   {
@@ -3148,6 +3207,15 @@
 
               ],
               "removeHeadersOnCopy" : "false"
+            },
+            {
+              "codeSignOnCopy" : "false",
+              "fileReference" : "PACKAGE:tastierino-macos::MAINGROUP::REF_6::REF_20",
+              "guid" : "PACKAGE-TARGET:TastierinoCore-BD3680F30EFBAB9-dynamic::BUILDPHASE_0::20",
+              "platformFilters" : [
+
+              ],
+              "removeHeadersOnCopy" : "false"
             }
           ],
           "guid" : "PACKAGE-TARGET:TastierinoCore-BD3680F30EFBAB9-dynamic::BUILDPHASE_0",
@@ -3173,7 +3241,7 @@
       "productTypeIdentifier" : "com.apple.product-type.library.dynamic",
       "type" : "standard"
     },
-    "signature" : "f2f11e8ade4769842642a7da2251bfeb016bb3dda56e130bbe324b865eb9c4b2",
+    "signature" : "1cd396a0074944f309ac5d5b5a4796368245eb82cfd8efd0b51d46d1c508f31c",
     "type" : "target"
   },
   {

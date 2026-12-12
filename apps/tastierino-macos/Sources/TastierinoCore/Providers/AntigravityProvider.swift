@@ -42,9 +42,17 @@ public final class AntigravityProvider: AgentProvider, @unchecked Sendable {
     }
 
     public func focus(session: AgentSession) {
+        let bundleIDs = ["com.google.antigravity", "com.google.antigravity.ide"]
+        let appNames = ["Antigravity", "Antigravity IDE"]
         DesktopAppFocuser.focusApp(
-            bundleIdentifiers: ["com.google.antigravity", "com.google.antigravity.ide"],
-            appNames: ["Antigravity", "Antigravity IDE"]
+            bundleIdentifiers: bundleIDs,
+            appNames: appNames
+        )
+        DesktopAppFocuser.selectConversationByTitle(
+            bundleIdentifiers: bundleIDs,
+            appNames: appNames,
+            title: session.title,
+            prefix: "Conversation: "
         )
     }
 

@@ -6,48 +6,40 @@
         "comment": "",
         "key": "Tastierino",
         "location": {
-          "startingColumn": 18,
-          "startingLine": 56
+          "startingColumn": 22,
+          "startingLine": 16
         }
       },
       {
         "comment": "",
         "key": "Connesso",
         "location": {
-          "startingColumn": 30,
-          "startingLine": 71
-        }
-      },
-      {
-        "comment": "",
-        "key": "Connesso • v%@",
-        "location": {
-          "startingColumn": 30,
-          "startingLine": 67
+          "startingColumn": 61,
+          "startingLine": 26
         }
       },
       {
         "comment": "",
         "key": "Disconnesso",
         "location": {
-          "startingColumn": 26,
-          "startingLine": 76
-        }
-      },
-      {
-        "comment": "",
-        "key": "Esci",
-        "location": {
-          "startingColumn": 20,
-          "startingLine": 97
+          "startingColumn": 74,
+          "startingLine": 26
         }
       },
       {
         "comment": "",
         "key": "Impostazioni…",
         "location": {
-          "startingColumn": 23,
-          "startingLine": 90
+          "startingColumn": 30,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Esci",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 85
         }
       }
     ]

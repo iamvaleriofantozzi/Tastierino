@@ -3,20 +3,30 @@ import TastierinoCore
 
 enum SettingsSection: String, CaseIterable, Identifiable {
     case general = "Generale"
-    case providersSlots = "Slot & Provider"
-    case ledProfiles = "LED & Profili"
-    case encoder = "Encoder & Scorciatoie"
-    case hardware = "Hardware & Diagnostica"
+    case providersSlots = "Tasti e App"
+    case ledProfiles = "Luci LED"
+    case encoder = "Manopola e Gesti"
+    case hardware = "Dispositivo"
 
     var id: String { rawValue }
 
     var sfSymbol: String {
         switch self {
-        case .general: return "gearshape"
-        case .providersSlots: return "square.grid.3x1.below.line.grid.1x2"
-        case .ledProfiles: return "lightbulb.led"
-        case .encoder: return "dial.medium"
-        case .hardware: return "cpu"
+        case .general: return "gearshape.fill"
+        case .providersSlots: return "square.grid.2x2.fill"
+        case .ledProfiles: return "sun.max.fill"
+        case .encoder: return "dial.medium.fill"
+        case .hardware: return "keyboard.fill"
+        }
+    }
+
+    var badgeColor: Color {
+        switch self {
+        case .general: return .gray
+        case .providersSlots: return .blue
+        case .ledProfiles: return .orange
+        case .encoder: return .purple
+        case .hardware: return .green
         }
     }
 }
@@ -28,11 +38,24 @@ struct SettingsWindowView: View {
     var body: some View {
         NavigationSplitView {
             List(SettingsSection.allCases, selection: $selectedSection) { section in
-                Label(section.rawValue, systemImage: section.sfSymbol)
-                    .tag(section)
+                HStack(spacing: 9) {
+                    AppleSidebarBadge(
+                        systemName: section.sfSymbol,
+                        color: section.badgeColor
+                    )
+                    Text(section.rawValue)
+                        .font(.body)
+                }
+                .padding(.vertical, 2)
+                .tag(section)
             }
-            .navigationSplitViewColumnWidth(min: 190, ideal: 200, max: 230)
+            .navigationSplitViewColumnWidth(min: 205, ideal: 215, max: 240)
             .listStyle(.sidebar)
+            .safeAreaInset(edge: .bottom) {
+                SidebarConnectionStatus(orchestrator: container.orchestrator)
+                    .padding(.horizontal, 16)
+                    .padding(.vertical, 12)
+            }
         } detail: {
             Group {
                 switch selectedSection {
@@ -57,6 +80,22 @@ struct SettingsWindowView: View {
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
-        .frame(minWidth: 760, minHeight: 540)
+        .frame(minWidth: 740, minHeight: 540)
+    }
+}
+
+private struct SidebarConnectionStatus: View {
+    @ObservedObject var orchestrator: SlotOrchestrator
+
+    var body: some View {
+        HStack(spacing: 7) {
+            Circle()
+                .fill(orchestrator.isHardwareConnected ? Color.green : Color.orange)
+                .frame(width: 7, height: 7)
+            Text(orchestrator.isHardwareConnected ? "Tastierino connesso" : "Tastierino disconnesso")
+                .font(.caption)
+                .foregroundStyle(.secondary)
+            Spacer(minLength: 0)
+        }
     }
 }
